@@ -1,0 +1,232 @@
+[
+  {
+    "case_id": "unsupported_mode",
+    "record": {
+      "v": 1,
+      "kind": "run",
+      "project_id": "pilot",
+      "run_id": "example-1",
+      "entry": "smart_launch",
+      "profile": "local",
+      "mode": "autonomous",
+      "state": "WAITING",
+      "state_version": 3,
+      "manifest_sha256": "4444444444444444444444444444444444444444444444444444444444444444"
+    }
+  },
+  {
+    "case_id": "zero_quota",
+    "record": {
+      "v": 1,
+      "kind": "project",
+      "project_id": "pilot",
+      "locale": "ru",
+      "quota_bytes": 0,
+      "default_mode": "supervised",
+      "policy_version": "p1"
+    }
+  },
+  {
+    "case_id": "missing_mate",
+    "record": {
+      "v": 1,
+      "kind": "sample",
+      "project_id": "pilot",
+      "sample_id": "WT_1",
+      "source_id": "GSM1627450",
+      "dataset_id": "GSE66666",
+      "subject_id": "unit-1",
+      "group": "WT",
+      "runs": [
+        {
+          "accession": "SRR1871481",
+          "layout": "PAIRED",
+          "read_1_sha256": "261d73ec08ad5bc8399e981842eb6786d576ee04a690a5852a9c03153d1101e2",
+          "read_2_sha256": null
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "repeated_sample_in_pair",
+    "record": {
+      "v": 1,
+      "kind": "pair",
+      "project_id": "paired-demo",
+      "dataset_id": "fixture",
+      "pair_id": "pair1",
+      "subject_id": "s1",
+      "sample_ids": ["A1","A1"]
+    }
+  },
+  {
+    "case_id": "pair_for_independent",
+    "record": {
+      "v": 1,
+      "kind": "cohort",
+      "project_id": "pilot",
+      "cohort_id": "cohort-1",
+      "dataset_id": "GSE66666",
+      "revision": 1,
+      "design": "independent",
+      "levels": ["WT","athb1-1"],
+      "sample_ids": ["WT_1","WT_2","WT_3","athb1-1_1","athb1-1_2","athb1-1_3"],
+      "pair_ids": ["p1"]
+    }
+  },
+  {
+    "case_id": "no_pairs",
+    "record": {
+      "v": 1,
+      "kind": "cohort",
+      "project_id": "paired-demo",
+      "dataset_id": "fixture",
+      "cohort_id": "paired",
+      "revision": 1,
+      "design": "paired",
+      "levels": ["A","B"],
+      "sample_ids": ["B2","A1","B1","A2"],
+      "pair_ids": []
+    }
+  },
+  {
+    "case_id": "free_command",
+    "record": {
+      "v": 1,
+      "kind": "plan",
+      "project_id": "pilot",
+      "run_id": "example-1",
+      "plan_id": "proposal",
+      "revision": 1,
+      "mode": "supervised",
+      "profile": "local",
+      "policy_version": "p1",
+      "scope_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "steps": [
+        {
+          "step_id": "select",
+          "action": "arbitrary.command",
+          "input_ids": ["GSE66666"],
+          "arguments_sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+          "requires": []
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "model_approval",
+    "record": {
+      "v": 1,
+      "kind": "approval",
+      "project_id": "pilot",
+      "run_id": "example-1",
+      "plan_id": "proposal",
+      "revision": 1,
+      "approval_id": "decision-1",
+      "step_id": "select",
+      "scope_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "decision": "approve",
+      "actor": "llm",
+      "via": "cli",
+      "decided_at": "2026-12-13T10:00:00Z"
+    }
+  },
+  {
+    "case_id": "invalid_timestamp",
+    "record": {
+      "v": 1,
+      "kind": "approval",
+      "project_id": "pilot",
+      "run_id": "example-1",
+      "plan_id": "proposal",
+      "revision": 1,
+      "approval_id": "decision-1",
+      "step_id": "select",
+      "scope_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "decision": "approve",
+      "actor": "user",
+      "via": "cli",
+      "decided_at": "yesterday"
+    }
+  },
+  {
+    "case_id": "fourth_retry",
+    "record": {
+      "v": 1,
+      "kind": "incident",
+      "project_id": "pilot",
+      "run_id": "example-1",
+      "incident_id": "issue-1",
+      "step_id": "run",
+      "tool": "Nextflow",
+      "category": "file",
+      "log_sha256": "6666666666666666666666666666666666666666666666666666666666666666",
+      "internal_retries": 2,
+      "external_retries": 2,
+      "status": "resolved"
+    }
+  },
+  {
+    "case_id": "unknown_retry",
+    "record": {
+      "v": 1,
+      "kind": "incident",
+      "project_id": "pilot",
+      "run_id": "example-1",
+      "incident_id": "issue-1",
+      "step_id": "run",
+      "tool": "Nextflow",
+      "category": "unknown",
+      "log_sha256": "6666666666666666666666666666666666666666666666666666666666666666",
+      "internal_retries": 1,
+      "external_retries": 2,
+      "status": "retry_reserved"
+    }
+  },
+  {
+    "case_id": "missing_output",
+    "record": {
+      "v": 1,
+      "kind": "result",
+      "project_id": "pilot",
+      "run_id": "example-1",
+      "step_id": "run",
+      "scope_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "status": "complete",
+      "artifact_ids": [],
+      "unavailable": [],
+      "source_ids": []
+    }
+  },
+  {
+    "case_id": "invalid_checksum",
+    "record": {
+      "v": 1,
+      "kind": "artifact",
+      "project_id": "pilot",
+      "artifact_id": "counts",
+      "producer_run": "example-1",
+      "media_type": "text/tab-separated-values",
+      "bytes": 1319669,
+      "sha256": "abc"
+    }
+  },
+  {
+    "case_id": "extra_field",
+    "record": {
+      "v": 1,
+      "kind": "event",
+      "project_id": "pilot",
+      "run_id": "example-1",
+      "event_id": "ev1",
+      "seq": 1,
+      "at": "2026-12-13T10:00:00Z",
+      "step_id": "select",
+      "type": "approval",
+      "outcome": "ok",
+      "payload_sha256": "9999999999999999999999999999999999999999999999999999999999999999",
+      "elapsed_ms": 0,
+      "api_key": null
+    }
+  }
+]

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.sha256 -text
+M0-SAMPLES.tsv -text
+M0-results/* -text
+M0-local.config -text
+*.cmd text eol=crlf

@@ -1,0 +1,59 @@
+Package	Version	License
+abind	1.4-8	MIT + file LICENSE
+askpass	1.2.1	MIT + file LICENSE
+BH	1.87.0-1	BSL-1.0
+Biobase	2.66.0	Artistic-2.0
+BiocGenerics	0.52.0	Artistic-2.0
+BiocParallel	1.40.0	GPL-2 | GPL-3
+cli	3.6.5	MIT + file LICENSE
+cpp11	0.5.2	MIT + file LICENSE
+crayon	1.5.3	MIT + file LICENSE
+curl	7.0.0	MIT + file LICENSE
+DelayedArray	0.32.0	Artistic-2.0
+DESeq2	1.46.0	LGPL (>= 3)
+farver	2.1.2	MIT + file LICENSE
+formatR	1.14	GPL
+futile.logger	1.4.3	LGPL-3
+futile.options	1.0.1	LGPL-3
+GenomeInfoDb	1.42.0	Artistic-2.0
+GenomeInfoDbData	1.2.13	Artistic-2.0
+GenomicRanges	1.58.0	Artistic-2.0
+ggplot2	3.5.1	MIT + file LICENSE
+glue	1.8.0	MIT + file LICENSE
+gtable	0.3.6	MIT + file LICENSE
+httr	1.4.7	MIT + file LICENSE
+IRanges	2.40.0	Artistic-2.0
+isoband	0.2.7	MIT + file LICENSE
+jsonlite	2.0.0	MIT + file LICENSE
+labeling	0.4.3	MIT + file LICENSE | Unlimited
+lambda.r	1.2.4	LGPL-3
+lifecycle	1.0.4	MIT + file LICENSE
+locfit	1.5-9.12	GPL (>= 2)
+magrittr	2.0.4	MIT + file LICENSE
+MatrixGenerics	1.18.0	Artistic-2.0
+matrixStats	1.5.0	Artistic-2.0
+mime	0.13	GPL
+openssl	2.3.4	MIT + file LICENSE
+pillar	1.11.1	MIT + file LICENSE
+pkgconfig	2.0.3	MIT + file LICENSE
+R6	2.6.1	MIT + file LICENSE
+RColorBrewer	1.1-3	Apache License 2.0
+Rcpp	1.1.0	GPL (>= 2)
+RcppArmadillo	15.2.2-1	GPL (>= 2)
+rlang	1.1.6	MIT + file LICENSE
+S4Arrays	1.6.0	Artistic-2.0
+S4Vectors	0.44.0	Artistic-2.0
+scales	1.4.0	MIT + file LICENSE
+snow	0.4-4	GPL
+SparseArray	1.6.0	Artistic-2.0
+SummarizedExperiment	1.36.0	Artistic-2.0
+sys	3.4.3	MIT + file LICENSE
+tibble	3.3.0	MIT + file LICENSE
+tximport	1.34.0	LGPL (>=2)
+UCSC.utils	1.2.0	Artistic-2.0
+utf8	1.2.6	Apache License (== 2.0) | file LICENSE
+vctrs	0.6.5	MIT + file LICENSE
+viridisLite	0.4.2	MIT + file LICENSE
+withr	3.0.2	MIT + file LICENSE
+XVector	0.46.0	Artistic-2.0
+zlibbioc	1.52.0	Artistic-2.0 + file LICENSE

@@ -1,0 +1,14 @@
+{
+  "id": "E11",
+  "scenario": "healing",
+  "lang": "en",
+  "studies": [],
+  "incident": "CI10EVENT",
+  "question": "CI fixture number 11. Validate the input shape.",
+  "inputs": {
+    "tool": "Salmon",
+    "log": "Synthetic failure number 10",
+    "internal": 1,
+    "external": 0
+  }
+}

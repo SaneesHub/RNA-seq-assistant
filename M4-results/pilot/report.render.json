@@ -1,0 +1,14 @@
+{
+  "partial": false,
+  "figures": [
+    "volcano",
+    "heatmap"
+  ],
+  "directory": ".",
+  "reports": [
+    "report.ru.html",
+    "report.ru.md",
+    "report.en.html",
+    "report.en.md"
+  ]
+}

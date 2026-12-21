@@ -1,0 +1,26 @@
+{
+  "run": "ecb7ad91b754479fb79b31a72525d663",
+  "scope": "c50034e32c53cf9fae280bd3ea567bd9a6764d3577a95aa6d4cf0d3f88666b7b",
+  "state": "SUCCEEDED",
+  "approvals": [
+    "s1",
+    "s6"
+  ],
+  "actions": [
+    "catalog.search",
+    "dataset.select",
+    "inputs.acquire",
+    "pipeline.run",
+    "qc.review",
+    "de.compute",
+    "method.choose",
+    "enrichment.run",
+    "report.render"
+  ],
+  "replay_events": 55,
+  "no_repeat": true,
+  "outcomes": {
+    "start": 9,
+    "ok": 9
+  }
+}

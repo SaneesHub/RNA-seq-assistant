@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gene expression</title><style>body{margin:0 auto;padding:5vw;max-width:860px;color:#142f46;
+            font:16px/1.6 system-ui;background:#fcfcfa}header{color:#007e79;font-weight:700}
+            h1{font-size:clamp(2rem,6vw,4rem);line-height:1.04;letter-spacing:-.04em}
+            h2{margin-top:42px;border-top:1px solid #b1c8cc;padding-top:12px}
+            section{display:flex;flex-wrap:wrap;gap:2rem;color:white;padding:2rem;background:#14384e}
+            b{display:block;font-size:2rem}img{width:100%;height:auto}a{display:inline-block;
+            margin-right:12px;color:#00716b}p{overflow-wrap:anywhere}</style><main><header>GSE66666 &nbsp; / &nbsp; RNA-SEQ &nbsp; · &nbsp; EN</header>
+<h1>Gene expression</h1>
+<p>Arabidopsis thaliana ATHB1 GSE66666</p>
+<p>Contrast • athb1-1 / WT</p>
+<section><div><b>32,309</b>DE rows</div><div><b>19</b>selected</div><div><b>25,507</b>ranked</div></section>
+<p>Selection rule · adjusted p &lt; 0.05 · |log₂FC| ≥ 1</p>
+<p>Six pilot samples verified.</p>
+<p>Salmon · DESeq2 · independent groups</p>
+<h2>Quality review</h2>
+<p>WT_1 · Δ -2637 · per_base_sequence_content (fail), sequence_length_distribution (warn)</p>
+<p>WT_2 · Δ -3021 · per_base_sequence_content (fail), sequence_length_distribution (warn)</p>
+<p>WT_3 · Δ -2726 · per_base_sequence_content (fail), sequence_length_distribution (warn)</p>
+<p>athb1-1_1 · Δ -2982 · per_base_sequence_content (fail), sequence_length_distribution (warn)</p>
+<p>athb1-1_2 · Δ -3141 · per_base_sequence_content (fail), sequence_length_distribution (warn)</p>
+<p>athb1-1_3 · Δ -3103 · per_base_sequence_content (fail), sequence_length_distribution (warn)</p>
+<p>Δ shows read-count change. QC excluded no samples.</p>
+<p>All samples retain a base composition flag. Check library preparation and compare profiles between groups.</p>
+<h2>Volcano plot</h2>
+<img src="volcano.png" alt="Volcano plot">
+<p>Teal marks increases and orange marks decreases. For large values the Y axis is logarithmic above 3.</p>
+<h2>Expression by sample</h2>
+<img src="heatmap.png" alt="Expression by sample">
+<p>Up to 20 variable selected genes, falling back to variable genes when selection is empty. Colors are row-standardized.</p>
+<h2>Functional enrichment</h2>
+<p>GO · GSEA · coverage 13463/25507 · significant sets 6/499 · FDR &lt; 0.05</p>
+<p>1000 permutations, seed 42. Tied ranks 10.09%. Ties ordered by ID. Borderline findings may vary.</p>
+<p>Reversing the order of tied ranks changes significance for GO:0071230 cellular response to amino acid stimulus · FDR 0.04194 → 0.05426</p>
+<p>GO:0010345 suberin biosynthetic process · FDR 0.01835 · NES 2.182</p>
+<p>GO:0052544 defense response by callose deposition in cell wall · FDR 0.0364 · NES 2.031</p>
+<p>GO:0071230 cellular response to amino acid stimulus · FDR 0.04194 · NES 1.953</p>
+<p>GO:0009682 induced systemic resistance · FDR 0.04325 · NES 2.048</p>
+<p>GO:0000162 tryptophan biosynthetic process · FDR 0.04368 · NES 1.930</p>
+<p>GO:0009407 toxin catabolic process · FDR 0.04696 · NES 1.967</p>
+<p>A leading term — GO:0010345 suberin biosynthetic process. Its genes are concentrated toward athb1-1. Association does not establish causality.</p>
+<p>Gene Ontology Consortium / TAIR · 2024-01-17 · 2026-12-14 · CC BY 4.0 · https://geneontology.org/docs/go-citation-policy/</p>
+<p>Direct GO biological process annotations, 15–500 genes. DOI 10.5281/zenodo.10536401</p>
+<p>Reactome was not evaluated. No compatible annotations supplied.</p>
+<h2>References and limitations</h2>
+<a href="https://pubmed.ncbi.nlm.nih.gov/36866529/">Gene Ontology · PMID 36866529</a>
+<a href="https://pubmed.ncbi.nlm.nih.gov/25865500/">AtHB1 and hypocotyl elongation · PMID 25865500</a>
+<a href="https://pubmed.ncbi.nlm.nih.gov/25516281/">DESeq2 · PMID 25516281</a>
+<a href="https://pubmed.ncbi.nlm.nih.gov/16199517/">GSEA · PMID 16199517</a>
+<p>References provide study and method context. Biological conclusions require expert review.</p></main></html>

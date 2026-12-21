@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "profile": "local",
+  "quota_bytes": 60000000000,
+  "versions": {
+    "uv": "0.8.22",
+    "java": "21.0.13.1",
+    "nextflow": "25.10.9",
+    "sra": "3.0.3",
+    "rnaseq": "3.28.0",
+    "salmon": "2.11.0",
+    "ollama": "0.32.4"
+  },
+  "pipeline_commit": "f24c6c0e9469d04975d87c3a8bf9020800978782",
+  "plugins_sha512": {
+    "nf-schema-2.7.3": "16c743e22f6b65484e304425dd49c4c7af781e43edb71894c27d61a45af217366e1f84500c777ca89651117984728cb38fa2b0a1959db5413ffabc81e7985bd0",
+    "nf-core-utils-0.7.0": "27895b04d1a2f7359b8ade9ae5e1555f6915a7e0806f5f78e2b7396ef7b63dde828ef8088a61848af0fd6d39a5c82b5cb307d9518d2555e62c97c6d9b59671ed"
+  },
+  "nextflow_sha256": "8f3e6efe3b700c298aedf45ba2d5ec0d17bd5f480362b1b46145ea6bfbe46987",
+  "geo": "GSE66666",
+  "reference": "Ensembl Plants 63, TAIR10",
+  "reference_sha256": {
+    "Arabidopsis_thaliana.TAIR10.63.gtf.gz": "865e4129d57814ce2746d42d08b154899e3ae0b0bf603d7ba16a2dde35b67e48",
+    "Arabidopsis_thaliana.TAIR10.dna.toplevel.fa.gz": "80a13166003333ba4982b57abdb3d2b62037bc831f4da29ea378c1b776fff8e2"
+  },
+  "models_volume": "pet-test-m0-qwen-models-01",
+  "models_bytes": 1032024920,
+  "models": {
+    "qwen2.5:1.5b": {
+      "format": "Q4_K_M",
+      "sha256": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b"
+    },
+    "all-minilm:l6-v2": {
+      "format": "F16",
+      "sha256": "1b226e2802dbb772b5fc32a58f103ca1804ef7501331012de126ab22f67475ef"
+    }
+  },
+  "images": [
+    {
+      "tag": "community.wave.seqera.io/library/salmon:2.11.0--989e01c80144b039",
+      "ref": "community.wave.seqera.io/library/salmon@sha256:94eef951d53dd1f5e6b16d204e9a42a44da8c56b9c416367019eb2d9a8460261",
+      "id": "sha256:cae77a9d05f59dd3d5b962f444fcd7f6d8bf638baff712171ec82df4ba699d9b",
+      "bytes": 141840994
+    },
+    {
+      "tag": "community.wave.seqera.io/library/htslib_samtools:1.25--704fb80d75745bd4",
+      "ref": "community.wave.seqera.io/library/htslib_samtools@sha256:58bb7138f8ce684713fe71c74066ffb17c79204bbbc73bc392827313fb91826a",
+      "id": "sha256:7f9bddfc16f1c0a8f769164246fb6621aa9eb019a2b4d6187dca968263c3a03d",
+      "bytes": 202353189
+    },
+    {
+      "tag": "community.wave.seqera.io/library/perl:5.26.2--2f879f377ee6109b",
+      "ref": "community.wave.seqera.io/library/perl@sha256:e5be8702b846322fd9582306e80004bcc709a10ea617e48e72be97e085a476b2",
+      "id": "sha256:46542f88a8686d398a617341ab2b82c9cfe0eab5a6a0d53e4b81916b5883570a",
+      "bytes": 189547745
+    },
+    {
+      "tag": "community.wave.seqera.io/library/python:3.10.4--b5b45c494792cf95",
+      "ref": "community.wave.seqera.io/library/python@sha256:f5113fee3ba6dcc6f1a5c8ba67f824b4bcfa8fba3885cd833ff5bb8ca8763299",
+      "id": "sha256:96b37233eb69afdc2303e4403a3abcc7618c015fbb3982c42046a3d61a85560b",
+      "bytes": 248879626
+    },
+    {
+      "tag": "community.wave.seqera.io/library/python:3.14.5--de7566bbce1bfa41",
+      "ref": "community.wave.seqera.io/library/python@sha256:0fe09cbed27e18e3f641f5880a10904d7b25c871ed24d2a06284547aa1a74df0",
+      "id": "sha256:77aa0dae3b8238f623af351b82e6df4df3cfd34ccfc02c1b1db0a4c792ebc0d4",
+      "bytes": 282025712
+    },
+    {
+      "tag": "community.wave.seqera.io/library/fastqc:0.13.0--b342db7b694c9af4",
+      "ref": "community.wave.seqera.io/library/fastqc@sha256:5dbe9d091f1cbd37fa044ce34bd01da53ad1254b83c00946a107a53e9166f1be",
+      "id": "sha256:ac14d4b7f2c14b3957a9fae165d3e48679dc755167b4e5d1599a034afc62ca2f",
+      "bytes": 762289757
+    },
+    {
+      "tag": "ollama/ollama:latest",
+      "ref": "ollama/ollama@sha256:10c13eb515db310990527d36ca14a136da4bcc0fbf2bf3b15e9c1f111e9d3cd4",
+      "id": "sha256:e10d87b02ec153ccaddc4642bd31a9789623ec86195e800f0827d1a9b50b4e10",
+      "bytes": 4764296529
+    },
+    {
+      "tag": "community.wave.seqera.io/library/bioconductor-tximeta_jq:78bccd386c46a07c",
+      "ref": "community.wave.seqera.io/library/bioconductor-tximeta_jq@sha256:b8b4a40e7c126ed0182341087883eff161487814a3ddc9b168fc6ba104842189",
+      "id": "sha256:9f3452dc43b4aae0505d1cb3935cea00815ae5d09c505badf774caeb09703986",
+      "bytes": 2303087087
+    },
+    {
+      "tag": "community.wave.seqera.io/library/trim-galore:2.3.0--6a38a479b4972363",
+      "ref": "community.wave.seqera.io/library/trim-galore@sha256:51c7ccb48048e4b08bcbc60796d9be8e41cda648dba02e8710f71c1b74f008d8",
+      "id": "sha256:a8ef24b2e76f6b18420ffe2251991c32d64a8c5995c1ea5237326cbda5896f3d",
+      "bytes": 104612389
+    },
+    {
+      "tag": "community.wave.seqera.io/library/multiqc:c17fb751507e9dfc",
+      "ref": "community.wave.seqera.io/library/multiqc@sha256:ae074e961979ea85c72c6c67a8ed432fa3368c736b8fe37799f7223901ac84ab",
+      "id": "sha256:40377d4421606bf829f29b2e8f40f2ef31589624418d8de13456729f065f5e58",
+      "bytes": 1239627994
+    },
+    {
+      "tag": "community.wave.seqera.io/library/r-base_r-optparse_r-ggplot2_r-rcolorbrewer_pruned:9e75394d0bc21987",
+      "ref": "community.wave.seqera.io/library/r-base_r-optparse_r-ggplot2_r-rcolorbrewer_pruned@sha256:afd00df7ce26f38ecb2a063f65d441fc20c0803e5c7319ee5cbe3a23732a30dd",
+      "id": "sha256:34ea2a2eb51d343010c8469dcf0c1cae622fe797e46dd9408c6e7d77c489482a",
+      "bytes": 2045157955
+    },
+    {
+      "tag": "community.wave.seqera.io/library/coreutils_grep_gzip_lbzip2_pruned:838ba80435a629f8",
+      "ref": "community.wave.seqera.io/library/coreutils_grep_gzip_lbzip2_pruned@sha256:63c2c6b22e83b2f656e88fbb1553e595da4e9e58794e3bfcb98b20b3837f328a",
+      "id": "sha256:a2fb83afd6e3a0a18d587e80b07b7e9791819c56c4a0a8ea9e12df2641352cdc",
+      "bytes": 154967910
+    },
+    {
+      "tag": "community.wave.seqera.io/library/rsem_star:5acb4e8c03239c32",
+      "ref": "community.wave.seqera.io/library/rsem_star@sha256:5f807a3a7e9850209445f02dbcbe64778d516ca68cf5a778f49a5b5bc61fea0a",
+      "id": "sha256:621cc194cbad3d28f608b4a860e7ff58a92ca517ee972598b0eff99373fc9aa0",
+      "bytes": 1474200489
+    }
+  ]
+}

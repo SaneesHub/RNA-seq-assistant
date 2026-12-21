@@ -1,0 +1,20 @@
+{
+  "id": "D02",
+  "scenario": "qc",
+  "lang": "en",
+  "studies": [
+    "SIM-CEDAR"
+  ],
+  "incident": null,
+  "question": "One report is available. What should be reviewed and what can QC do?",
+  "inputs": {
+    "metric": "per_base_sequence_quality",
+    "before": {
+      "cd1": [
+        1300,
+        "warn"
+      ]
+    },
+    "after": null
+  }
+}

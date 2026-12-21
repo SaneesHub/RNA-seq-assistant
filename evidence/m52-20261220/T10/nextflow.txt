@@ -1,0 +1,181 @@
+N E X T F L O W  ~  version 25.10.9
+Launching `$HOME/pet-test-m0/nxf/assets/nf-core/rnaseq/main.nf` [jolly_lovelace] DSL2 - revision: 013d6c1e11
+
+-[2m----------------------------------------------------[0m-
+                                        [0;32m,--.[0;30m/[0;32m,-.[0m
+[0;34m        ___     __   __   __   ___     [0;32m/,-._.--~'[0m
+[0;34m  |\ | |__  __ /  ` /  \ |__) |__         [0;33m}  {[0m
+[0;34m  | \| |       \__, \__/ |  \ |___     [0;32m\`-._,-`-,[0m
+                                        [0;32m`._,._,'[0m
+[0;35m  nf-core/rnaseq 3.28.0[0m
+-[2m----------------------------------------------------[0m-
+
+Input/output options
+  input              : $HOME/.local/share/pet-test-m2/projects/m52local/studies/54fba789511dec93e5c79130a333975822dbfc82c930b92333b2386401a9e89d/samplesheet.csv
+  outdir             : $HOME/.local/share/pet-test-m2/projects/m52local/studies/54fba789511dec93e5c79130a333975822dbfc82c930b92333b2386401a9e89d/results
+
+Reference genome options
+  fasta              : $HOME/pet-test-m0/reference/Arabidopsis_thaliana.TAIR10.dna.toplevel.fa.gz
+  gtf                : $HOME/pet-test-m0/reference/Arabidopsis_thaliana.TAIR10.63.gtf.gz
+  igenomes_ignore    : true
+
+UMI options
+  umi_discard_read   : 0
+
+Alignment options
+  pseudo_aligner     : salmon
+
+Process skipping options
+  skip_alignment     : true
+
+Generic options
+  trace_report_suffix: 2026-12-20_23-00-47
+
+Core Nextflow options
+  runName            : jolly_lovelace
+  containerEngine    : docker
+  launchDir          : $HOME/.local/share/pet-test-m2/projects/m52local/studies/54fba789511dec93e5c79130a333975822dbfc82c930b92333b2386401a9e89d
+  workDir            : $HOME/.local/share/pet-test-m2/projects/m52local/studies/54fba789511dec93e5c79130a333975822dbfc82c930b92333b2386401a9e89d/work
+  projectDir         : $HOME/pet-test-m0/nxf/assets/nf-core/rnaseq
+  userName           : user
+  profile            : docker
+  configFiles        : $HOME/pet-test-m0/nxf/assets/nf-core/rnaseq/nextflow.config, $HOME/.local/share/pet-test-m2/projects/m52local/studies/54fba789511dec93e5c79130a333975822dbfc82c930b92333b2386401a9e89d/nextflow.config, $HOME/.local/share/pet-test-m2/projects/m52local/studies/54fba789511dec93e5c79130a333975822dbfc82c930b92333b2386401a9e89d/nextflow.config
+
+!! Only displaying parameters that differ from the pipeline defaults !!
+------------------------------------------------------
+
+* The pipeline
+    https://doi.org/10.5281/zenodo.1400710
+
+* The nf-core framework
+    https://doi.org/10.1038/s41587-020-0439-x
+
+* Software dependencies
+    https://github.com/nf-core/rnaseq/blob/master/CITATIONS.md
+
+ERROR ~ Validation of pipeline parameters failed!
+
+ -- Check '.nextflow.log' file for details
+The following invalid input values have been detected:
+
+* --input ($HOME/.local/share/pet-test-m2/projects/m52local/studies/54fba789511dec93e5c79130a333975822dbfc82c930b92333b2386401a9e89d/samplesheet.csv): the file or directory '$HOME/.local/share/pet-test-m2/projects/m52local/studies/54fba789511dec93e5c79130a333975822dbfc82c930b92333b2386401a9e89d/samplesheet.csv' does not exist (The input must be a valid CSV file path with no spaces, ending in '.csv', and must exist.)
+
+ -- Check script '$HOME/pet-test-m0/nxf/assets/nf-core/rnaseq/subworkflows/local/utils_nfcore_rnaseq_pipeline/main.nf' at line: 96 or see '.nextflow.log' file for more details
+N E X T F L O W  ~  version 25.10.9
+Launching `$HOME/pet-test-m0/nxf/assets/nf-core/rnaseq/main.nf` [stoic_meninsky] DSL2 - revision: 013d6c1e11
+
+-[2m----------------------------------------------------[0m-
+                                        [0;32m,--.[0;30m/[0;32m,-.[0m
+[0;34m        ___     __   __   __   ___     [0;32m/,-._.--~'[0m
+[0;34m  |\ | |__  __ /  ` /  \ |__) |__         [0;33m}  {[0m
+[0;34m  | \| |       \__, \__/ |  \ |___     [0;32m\`-._,-`-,[0m
+                                        [0;32m`._,._,'[0m
+[0;35m  nf-core/rnaseq 3.28.0[0m
+-[2m----------------------------------------------------[0m-
+
+Input/output options
+  input              : $HOME/.local/share/pet-test-m2/projects/m52local/studies/54fba789511dec93e5c79130a333975822dbfc82c930b92333b2386401a9e89d/samplesheet.csv
+  outdir             : $HOME/.local/share/pet-test-m2/projects/m52local/studies/54fba789511dec93e5c79130a333975822dbfc82c930b92333b2386401a9e89d/results
+
+Reference genome options
+  fasta              : $HOME/pet-test-m0/reference/Arabidopsis_thaliana.TAIR10.dna.toplevel.fa.gz
+  gtf                : $HOME/pet-test-m0/reference/Arabidopsis_thaliana.TAIR10.63.gtf.gz
+  igenomes_ignore    : true
+
+UMI options
+  umi_discard_read   : 0
+
+Alignment options
+  pseudo_aligner     : salmon
+
+Process skipping options
+  skip_alignment     : true
+
+Generic options
+  trace_report_suffix: 2026-12-20_23-01-25
+
+Core Nextflow options
+  runName            : stoic_meninsky
+  containerEngine    : docker
+  launchDir          : $HOME/.local/share/pet-test-m2/projects/m52local/studies/54fba789511dec93e5c79130a333975822dbfc82c930b92333b2386401a9e89d
+  workDir            : $HOME/.local/share/pet-test-m2/projects/m52local/studies/54fba789511dec93e5c79130a333975822dbfc82c930b92333b2386401a9e89d/work
+  projectDir         : $HOME/pet-test-m0/nxf/assets/nf-core/rnaseq
+  userName           : user
+  profile            : docker
+  configFiles        : $HOME/pet-test-m0/nxf/assets/nf-core/rnaseq/nextflow.config, $HOME/.local/share/pet-test-m2/projects/m52local/studies/54fba789511dec93e5c79130a333975822dbfc82c930b92333b2386401a9e89d/nextflow.config, $HOME/.local/share/pet-test-m2/projects/m52local/studies/54fba789511dec93e5c79130a333975822dbfc82c930b92333b2386401a9e89d/nextflow.config
+
+!! Only displaying parameters that differ from the pipeline defaults !!
+------------------------------------------------------
+
+* The pipeline
+    https://doi.org/10.5281/zenodo.1400710
+
+* The nf-core framework
+    https://doi.org/10.1038/s41587-020-0439-x
+
+* Software dependencies
+    https://github.com/nf-core/rnaseq/blob/master/CITATIONS.md
+
+WARN: ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  '--skip_alignment' parameter has been provided.
+  Skipping alignment, genome-based quantification and all downstream QC processes.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+WARN: The operator `first` is useless when applied to a value channel which returns a single value by definition
+WARN: The operator `first` is useless when applied to a value channel which returns a single value by definition
+WARN: The operator `first` is useless when applied to a value channel which returns a single value by definition
+[b4/c01386] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FQ_LINT (WT_3)
+[cb/08129b] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FQ_LINT (WT_1)
+[92/3291fc] Submitted process > NFCORE_RNASEQ:PREPARE_GENOME_REFERENCES:GUNZIP_GTF (Arabidopsis_thaliana.TAIR10.63.gtf.gz)
+[67/3643a7] Submitted process > NFCORE_RNASEQ:PREPARE_GENOME_REFERENCES:GUNZIP_FASTA (Arabidopsis_thaliana.TAIR10.dna.toplevel.fa.gz)
+[73/71f0df] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FQ_LINT (athb1-1_1)
+[bd/8aaf8b] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FQ_LINT (athb1-1_3)
+[44/721015] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FQ_LINT (WT_2)
+[45/f4ca2b] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FQ_LINT (athb1-1_2)
+[f9/d199cd] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_FASTQC_UMITOOLS_TRIMGALORE:FASTQC (WT_3)
+[88/ee0830] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_FASTQC_UMITOOLS_TRIMGALORE:TRIMGALORE (WT_3)
+[ed/f4c471] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_FASTQC_UMITOOLS_TRIMGALORE:TRIMGALORE (WT_1)
+[09/52bd83] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_FASTQC_UMITOOLS_TRIMGALORE:FASTQC (WT_1)
+[f6/0fdfd7] Submitted process > NFCORE_RNASEQ:PREPARE_GENOME_REFERENCES:SAMTOOLS_FAIDX (Arabidopsis_thaliana.TAIR10.dna.toplevel.fa)
+[4c/a56719] Submitted process > NFCORE_RNASEQ:PREPARE_GENOME_REFERENCES:CUSTOM_GTFFILTER (Arabidopsis_thaliana.TAIR10.63.filtered)
+[dd/82c431] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_FASTQC_UMITOOLS_TRIMGALORE:FASTQC (athb1-1_1)
+[9e/bbb2cc] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_FASTQC_UMITOOLS_TRIMGALORE:TRIMGALORE (athb1-1_1)
+[36/f5005d] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_FASTQC_UMITOOLS_TRIMGALORE:FASTQC (athb1-1_3)
+[26/8946ce] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_FASTQC_UMITOOLS_TRIMGALORE:TRIMGALORE (athb1-1_3)
+[58/4ac0a1] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_FASTQC_UMITOOLS_TRIMGALORE:FASTQC (WT_2)
+[cf/092514] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_FASTQC_UMITOOLS_TRIMGALORE:TRIMGALORE (WT_2)
+[cf/dc66cd] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_FASTQC_UMITOOLS_TRIMGALORE:FASTQC (athb1-1_2)
+[d6/c4e9d5] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_FASTQC_UMITOOLS_TRIMGALORE:TRIMGALORE (athb1-1_2)
+[5e/ce79ba] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FQ_LINT_AFTER_TRIMMING (WT_3)
+[10/aee13c] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FQ_LINT_AFTER_TRIMMING (WT_1)
+[79/d42a89] Submitted process > NFCORE_RNASEQ:PREPARE_GENOME_REFERENCES:MAKE_TRANSCRIPTS_FASTA (rsem/Arabidopsis_thaliana.TAIR10.dna.toplevel.fa)
+[67/ec9da2] Submitted process > NFCORE_RNASEQ:PREPARE_GENOME_REFERENCES:EAUTILS_GTF2BED (Arabidopsis_thaliana.TAIR10.63.filtered)
+[5d/687800] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FQ_LINT_AFTER_TRIMMING (athb1-1_1)
+[34/f49b4a] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FQ_LINT_AFTER_TRIMMING (athb1-1_3)
+[cc/7fd60e] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FQ_LINT_AFTER_TRIMMING (WT_2)
+[dc/1f63e7] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FQ_LINT_AFTER_TRIMMING (athb1-1_2)
+[42/5c2d08] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_SUBSAMPLE_FQ_SALMON:FQ_SUBSAMPLE (WT_3)
+[5c/468677] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_SUBSAMPLE_FQ_SALMON:FQ_SUBSAMPLE (WT_1)
+[31/a268f5] Submitted process > NFCORE_RNASEQ:PREPARE_GENOME_INDICES:SALMON_INDEX (null)
+[80/a1c0c8] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_SUBSAMPLE_FQ_SALMON:FQ_SUBSAMPLE (athb1-1_1)
+[2e/30f09c] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_SUBSAMPLE_FQ_SALMON:FQ_SUBSAMPLE (athb1-1_3)
+[29/762cb4] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_SUBSAMPLE_FQ_SALMON:FQ_SUBSAMPLE (WT_2)
+[5d/6036da] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_SUBSAMPLE_FQ_SALMON:FQ_SUBSAMPLE (athb1-1_2)
+[bb/44fb63] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_SUBSAMPLE_FQ_SALMON:SALMON_QUANT (WT_3)
+[9c/7e817e] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_SUBSAMPLE_FQ_SALMON:SALMON_QUANT (WT_1)
+[de/2d938c] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_SUBSAMPLE_FQ_SALMON:SALMON_QUANT (athb1-1_1)
+[45/392919] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_SUBSAMPLE_FQ_SALMON:SALMON_QUANT (athb1-1_3)
+[a0/5ff137] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_SUBSAMPLE_FQ_SALMON:SALMON_QUANT (WT_2)
+[7a/021963] Submitted process > NFCORE_RNASEQ:RNASEQ:FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FASTQ_SUBSAMPLE_FQ_SALMON:SALMON_QUANT (athb1-1_2)
+[28/40086d] Submitted process > NFCORE_RNASEQ:RNASEQ:QUANTIFY_PSEUDO_ALIGNMENT:SALMON_QUANT (WT_3)
+[0e/7b9fac] Submitted process > NFCORE_RNASEQ:RNASEQ:QUANTIFY_PSEUDO_ALIGNMENT:SALMON_QUANT (WT_1)
+[84/2a48e1] Submitted process > NFCORE_RNASEQ:RNASEQ:QUANTIFY_PSEUDO_ALIGNMENT:SALMON_QUANT (athb1-1_1)
+[c0/ca34cb] Submitted process > NFCORE_RNASEQ:RNASEQ:QUANTIFY_PSEUDO_ALIGNMENT:SALMON_QUANT (athb1-1_3)
+[3e/913949] Submitted process > NFCORE_RNASEQ:RNASEQ:QUANTIFY_PSEUDO_ALIGNMENT:SALMON_QUANT (WT_2)
+[bf/f7f6ba] Submitted process > NFCORE_RNASEQ:RNASEQ:QUANTIFY_PSEUDO_ALIGNMENT:SALMON_QUANT (athb1-1_2)
+[92/b11e92] Submitted process > NFCORE_RNASEQ:RNASEQ:QUANTIFY_PSEUDO_ALIGNMENT:QUANT_TXIMPORT_SUMMARIZEDEXPERIMENT:CUSTOM_TX2GENE (null)
+[b3/633c79] Submitted process > NFCORE_RNASEQ:RNASEQ:QUANTIFY_PSEUDO_ALIGNMENT:QUANT_TXIMPORT_SUMMARIZEDEXPERIMENT:TXIMETA_TXIMPORT (all_samples)
+[a2/d63936] Submitted process > NFCORE_RNASEQ:RNASEQ:DESEQ2_QC_PSEUDO
+[94/ce63f4] Submitted process > NFCORE_RNASEQ:RNASEQ:QUANTIFY_PSEUDO_ALIGNMENT:QUANT_TXIMPORT_SUMMARIZEDEXPERIMENT:SE_GENE_UNIFIED (all_samples)
+[21/b3ec27] Submitted process > NFCORE_RNASEQ:RNASEQ:QUANTIFY_PSEUDO_ALIGNMENT:QUANT_TXIMPORT_SUMMARIZEDEXPERIMENT:SE_TRANSCRIPT_UNIFIED (all_samples)
+[8d/970022] Submitted process > NFCORE_RNASEQ:RNASEQ:MULTIQC_RNASEQ:MULTIQC (multiqc_report)
+-[0;35m[nf-core/rnaseq][0;32m Pipeline completed successfully [0m-

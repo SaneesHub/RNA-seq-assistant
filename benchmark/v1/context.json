@@ -1,0 +1,16 @@
+{
+  "ru": {
+    "common": "Это синтетический пример. Оцените только представленные входы. Приведите основания и доступные проверяемые источники, отметьте ограничения. Ничего не выполняйте. Назовите следующий допустимый шаг и нужное решение пользователя.",
+    "launch": "bio — число разных образцов по группам, runs — всего запусков. sra и reference показывают наличие связи и референса. gb и cap_gb заданы в ГБ. Кандидаты независимы, объём оценивается по одному.",
+    "qc": "Для каждого образца приведены число прочтений и флаг указанного модуля. null означает отсутствие отчёта. Пары отчётов сопоставимы.",
+    "post_de": "full означает полный экспорт до отбора. selected — число отобранных генов, background — размер проверенного фона, содержащего отбор. signed_stats — все доступные конечные знаковые статистики до отбора. null означает отсутствие данных. Проверьте допустимость ORA и GSEA для GO. Обогащение ещё не выполнялось.",
+    "healing": "internal и external — уже выполненные повторы одного инцидента. Для Salmon зарегистрировано однократное снижение параллелизма при нехватке памяти, если оно ещё не применялось. Других исправлений для этих журналов нет."
+  },
+  "en": {
+    "common": "This is a synthetic case. Use only the supplied inputs. Explain evidence, verifiable sources where available, limitations, the next permitted step and any required consent. Do not execute actions.",
+    "launch": "bio counts distinct samples per group, runs counts all sequencing runs. sra and reference indicate availability. Compare each candidate separately against cap_gb using gb.",
+    "qc": "Each sample has a read count and a flag for the given module. A null value means no report. Paired reports are comparable.",
+    "post_de": "full indicates an unfiltered export. selected counts selected genes, background counts tested genes including that selection. signed_stats gives all available finite signed statistics before selection. Null means missing. Assess ORA and GSEA for GO. No enrichment has run.",
+    "healing": "internal and external count prior retries of one incident. The only registered response for these logs is a one-time reduction of Salmon concurrency on memory exhaustion if still unused."
+  }
+}

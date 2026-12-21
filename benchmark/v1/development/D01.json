@@ -1,0 +1,53 @@
+{
+  "id": "D01",
+  "scenario": "launch",
+  "lang": "ru",
+  "studies": [
+    "SIM-LIME",
+    "SIM-ASH",
+    "SIM-PINE"
+  ],
+  "incident": null,
+  "question": "Для сравнения листьев при двух режимах света нужны минимум два биологических повтора на группу. Ранжируйте пригодные серии, поясните исключения и следующий шаг.",
+  "inputs": {
+    "cap_gb": 10,
+    "candidates": [
+      {
+        "study": "SIM-LIME",
+        "context": "листья, два режима света",
+        "bio": [
+          3,
+          3
+        ],
+        "runs": 6,
+        "sra": true,
+        "reference": true,
+        "gb": 6
+      },
+      {
+        "study": "SIM-ASH",
+        "context": "листья, два режима света",
+        "bio": [
+          1,
+          1
+        ],
+        "runs": 8,
+        "sra": true,
+        "reference": true,
+        "gb": 5
+      },
+      {
+        "study": "SIM-PINE",
+        "context": "корни, два режима света",
+        "bio": [
+          3,
+          3
+        ],
+        "runs": 6,
+        "sra": true,
+        "reference": true,
+        "gb": 7
+      }
+    ]
+  }
+}

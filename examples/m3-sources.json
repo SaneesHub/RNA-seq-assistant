@@ -1,0 +1,37 @@
+{
+  "documents": [
+    {
+      "source_id": "retry",
+      "kind": "project",
+      "title": "ТЗ 0.2, раздел 4.4. Self-Healing",
+      "version": "0.2",
+      "url": "local://requirements/4.4",
+      "author": "Pet_test",
+      "license": "Local project use",
+      "retrieved": "2026-12-13",
+      "text": "Общий предел — три попытки восстановления на инцидент, включая внутренние повторы Nextflow. Исходный сбой открывает инцидент. Счётчик сохраняется после перезапуска. При исчерпании попыток остановиться."
+    },
+    {
+      "source_id": "qc",
+      "kind": "project",
+      "title": "Adaptive QC, section 4.2",
+      "version": "0.2",
+      "url": "local://requirements/4.2",
+      "author": "Pet_test",
+      "license": "Local project use",
+      "retrieved": "2026-12-13",
+      "text": "Обработку FASTQ выполняет только nf-core/rnaseq. Агент не запускает тримминг или повторный FastQC, не изменяет файлы и не исключает образцы."
+    },
+    {
+      "source_id": "replay",
+      "kind": "project",
+      "title": "Replay, section 6",
+      "version": "0.2",
+      "url": "local://requirements/6",
+      "author": "Pet_test",
+      "license": "Local project use",
+      "retrieved": "2026-12-13",
+      "text": "Replay reconstructs recorded decisions offline. It cannot call a language model, tools or external sources. A replay is not a new experiment."
+    }
+  ]
+}

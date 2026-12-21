@@ -1,0 +1,20 @@
+Sample	python	bioconductor-deseq2	r-base	perl	fastqc	fq	gunzip	rsem	salmon	samtools	bioconductor-summarizedexperiment	trimgalore	bioconductor-tximeta	nf-core/rnaseq	Nextflow
+CUSTOM_GTFFILTER	3.14.5														
+CUSTOM_TX2GENE	3.10.4														
+DESEQ2_QC_PSEUDO		1.46.0	4.4.2												
+EAUTILS_GTF2BED				5.26.2											
+FASTQC					0.13.0										
+FQ_LINT						0.12.0									
+FQ_LINT_AFTER_TRIMMING						0.12.0									
+FQ_SUBSAMPLE						0.12.0									
+GUNZIP_FASTA							1.13								
+GUNZIP_GTF							1.13								
+MAKE_TRANSCRIPTS_FASTA								1.3.1							
+SALMON_INDEX									2.11.0						
+SALMON_QUANT									2.11.0						
+SAMTOOLS_FAIDX										1.25					
+SE_GENE_UNIFIED											1.32.0				
+SE_TRANSCRIPT_UNIFIED											1.32.0				
+TXIMETA_TXIMPORT													1.20.1		
+Trim Galore												2.3.0			
+Workflow														v3.28.0	25.10.9

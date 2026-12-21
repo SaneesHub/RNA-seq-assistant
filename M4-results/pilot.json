@@ -1,0 +1,114 @@
+{
+  "cli": "5cfadd0669d3440692836ddf853be31b",
+  "ui": "ecb7ad91b754479fb79b31a72525d663",
+  "dataset": "GSE66666",
+  "pilot": {
+    "task": "study",
+    "question": "Arabidopsis thaliana ATHB1 GSE66666",
+    "live": false,
+    "pipeline": "reuse",
+    "before": [],
+    "after": [],
+    "table": null,
+    "matrix": null,
+    "background": null,
+    "reactome": null,
+    "metadata": null,
+    "log": null,
+    "design_file": null,
+    "approved_ids": [],
+    "observed_sha": "",
+    "tool": "Salmon",
+    "source": "DESeq2",
+    "contrast": "athb1-1 / WT",
+    "complete": false,
+    "alpha": 0.05,
+    "effect": 1.0,
+    "method": "GSEA",
+    "seed": 42,
+    "permutations": 1000,
+    "advice": "baseline"
+  },
+  "state": "SUCCEEDED",
+  "actions": [
+    "catalog.search",
+    "dataset.select",
+    "inputs.acquire",
+    "pipeline.run",
+    "qc.review",
+    "de.compute",
+    "method.choose",
+    "enrichment.run",
+    "report.render"
+  ],
+  "matching_hashes": {
+    "de.tsv": "0ba373931d770bba3278f251893a0c86c135ddfa65616ab7866e651d22abe5af",
+    "expression.tsv": "3719ff762fb8f92467acd94f4be1f1d38e45bc484635b2b8bd2dcea2d9446ef1",
+    "selected.txt": "bfcbdb03b0e65ad2d88143455bdcab8090d193adf885e8562fa55baf5a52d537",
+    "qc.review.json": "93c071f526b4d2144d44d69bdcf3f3756e3f26aa105f11646ceaa3340c3fa196",
+    "GO.tsv": "c87818d2ba0c1d6d8551abebb7cc834875d76ce7d1d3b46126ee3f7ae5081ead"
+  },
+  "stats": {
+    "background": 21600,
+    "contrast": "athb1-1 / WT",
+    "design": "independent",
+    "eligible": [
+      "ORA",
+      "GSEA"
+    ],
+    "full": true,
+    "genes": 32309,
+    "image": "community.wave.seqera.io/library/r-base_r-optparse_r-ggplot2_r-rcolorbrewer_pruned@sha256:afd00df7ce26f38ecb2a063f65d441fc20c0803e5c7319ee5cbe3a23732a30dd",
+    "levels": [
+      "WT",
+      "athb1-1"
+    ],
+    "matrix_sha256": "abbc1764e45fdce4883bb29c3bc071741e20fe86dad6b609fd1c7336f597fdf1",
+    "r_script": "07f53fc30c875b497ca7064934a63db8c66f3080cc161c118f632c664b834a21",
+    "rank_field": "stat",
+    "ranked": 25507,
+    "reason": "Use the complete signed ranking for weak coordinated shifts.",
+    "recommendation": "GSEA",
+    "rows": [
+      [
+        "WT_1",
+        "WT",
+        "unit-1"
+      ],
+      [
+        "WT_2",
+        "WT",
+        "unit-2"
+      ],
+      [
+        "WT_3",
+        "WT",
+        "unit-3"
+      ],
+      [
+        "athb1-1_1",
+        "athb1-1",
+        "unit-4"
+      ],
+      [
+        "athb1-1_2",
+        "athb1-1",
+        "unit-5"
+      ],
+      [
+        "athb1-1_3",
+        "athb1-1",
+        "unit-6"
+      ]
+    ],
+    "selected": 19,
+    "sha256": "0ba373931d770bba3278f251893a0c86c135ddfa65616ab7866e651d22abe5af"
+  },
+  "controls": [
+    {
+      "term": "GO:0071230 cellular response to amino acid stimulus",
+      "main": 0.0419369635017364,
+      "reverse": 0.0542620793054453
+    }
+  ]
+}

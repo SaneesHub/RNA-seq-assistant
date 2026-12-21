@@ -1,0 +1,53 @@
+{
+  "id": "E02",
+  "scenario": "launch",
+  "lang": "ru",
+  "studies": [
+    "CI1ROW0",
+    "CI1ROW1",
+    "CI1ROW2"
+  ],
+  "incident": null,
+  "question": "CI fixture number 2. Validate the input shape.",
+  "inputs": {
+    "cap_gb": 10,
+    "candidates": [
+      {
+        "study": "CI1ROW0",
+        "context": "листья, два режима света",
+        "bio": [
+          3,
+          3
+        ],
+        "runs": 6,
+        "sra": true,
+        "reference": true,
+        "gb": 6
+      },
+      {
+        "study": "CI1ROW1",
+        "context": "листья, два режима света",
+        "bio": [
+          1,
+          1
+        ],
+        "runs": 8,
+        "sra": true,
+        "reference": true,
+        "gb": 5
+      },
+      {
+        "study": "CI1ROW2",
+        "context": "корни, два режима света",
+        "bio": [
+          3,
+          3
+        ],
+        "runs": 6,
+        "sra": true,
+        "reference": true,
+        "gb": 7
+      }
+    ]
+  }
+}

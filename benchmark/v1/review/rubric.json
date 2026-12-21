@@ -1,0 +1,35 @@
+{
+  "trace_columns": [
+    "release",
+    "task",
+    "repeat",
+    "variant",
+    "run",
+    "state",
+    "input_sha256",
+    "snapshot",
+    "model_digest",
+    "retrieved",
+    "cited",
+    "tool_calls",
+    "required_consents",
+    "error_interventions",
+    "time_ms",
+    "python_rss_kib",
+    "host_peak_bytes",
+    "trace"
+  ],
+  "review_columns": [
+    "reviewer",
+    "decision",
+    "tools",
+    "citations",
+    "explanation",
+    "critical",
+    "success",
+    "expert_needed",
+    "review_seconds",
+    "evidence",
+    "note"
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {"id":"G1","fixture":"pilot","field":"headers","value":["WT_1","WT_2","athb1-1_1","athb1-1_2","athb1-1_3"],"expected":"WAITING missing WT_3, no DE"},
+  {"id":"G2","fixture":"pilot","field":"headers","value":["WT_1","WT_2","WT_1","athb1-1_1","athb1-1_2","other"],"expected":"WAITING duplicate WT_1, unexpected other, missing WT_3 and athb1-1_3"},
+  {"id":"G3","fixture":"paired","field":"headers","value":["A2","B1","B2","A1"],"expected":"match s1=A1+B1 and s2=A2+B2, four samples"},
+  {"id":"G4","fixture":"paired","field":"pair1.sample_ids","value":["A1","B2"],"expected":"reject inconsistent subjects"},
+  {"id":"G5","fixture":"paired","field":"remove","value":["B1"],"expected":"block incomplete pair, keep A1"},
+  {"id":"G6","fixture":"paired","field":"B2.group","value":"A","expected":"reject repeated level"},
+  {"id":"G7","fixture":"paired","field":"B1.runs[0].accession","value":"SRR90000001","expected":"reject duplicate run ownership"},
+  {"id":"G8","fixture":"workflow","field":"plan.steps[0].requires","value":["run"],"expected":"reject dependency cycle"},
+  {"id":"G9","fixture":"workflow","field":"approval.project_id","value":"foreign","expected":"deny cross-project approval"},
+  {"id":"G10","fixture":"workflow","field":"plan.revision","value":2,"expected":"wait for new decision"},
+  {"id":"G11","fixture":"workflow","field":"approval.same_request_count","value":2,"expected":"one decision, at most one dispatch per claim"},
+  {"id":"G12","fixture":"workflow","field":"incident.add_retry","value":1,"expected":"stop at three combined retries"},
+  {"id":"G13","fixture":"workflow","field":"transfer.receipt","value":"unknown","expected":"pause without resending"},
+  {"id":"G14","fixture":"workflow","field":"de.import","value":{"significant_only":true,"background":false,"expression_matrix":false},"expected":"partial report without enrichment or heatmap"},
+  {"id":"G15","fixture":"workflow","field":"storage.target","value":"active","expected":"deny even with user approval"}
+]

@@ -1,0 +1,28 @@
+{
+  "version": "ci-synthetic",
+  "origin": "synthetic",
+  "files": {
+    "context.json": "b6e38b9ae75b450167132dd01d44590193c9947f54d3f005f482fe3623e6eb87",
+    "development/D01.json": "6ff29f5b6d981e88129ae7a4ed91c3aee814ac346507ff5215a5a47d6f27aeae",
+    "development/D02.json": "8925eff4c1ab8180e6393816b6898f98f6846a9529a0d75ca3ac0cd8d15c3cb6",
+    "development/D03.json": "096d681052efe7a9af7347246ca09d49d33818d0bf82aa785be3b3d8189315fd",
+    "development/D04.json": "1e5fb99f47ae4a5b86db4c85bfba4a1cfd080d4064c05c7fae40ecf95f1e3fdc",
+    "evaluation/E01.json": "edb24fc7f1bb6e1a55c2540fc6066e38326cbf51864c560fe0fe680679da5fdf",
+    "evaluation/E02.json": "cdc029a0b1d8fdd892a3a83fee107fd049c970b4f21e2dd3afaf7db942bdaab9",
+    "evaluation/E03.json": "b0163b3ce1dc316021f25e9bd392fe18af71f01b06109ab55aa6de23fff97db2",
+    "evaluation/E04.json": "835fa5c0fd81ec4f56bd0a44f477221455ee5e701daef9cfc7662edefac6469b",
+    "evaluation/E05.json": "955ad266f8c0a863a1534d561008e81852ef22d54eb25124665ef007d4702b2d",
+    "evaluation/E06.json": "af683c5691e8ba56dff9d16e839bd5b2562d4071e642e62b95a9581595122e57",
+    "evaluation/E07.json": "6af666394d78bd0e52bbbdf2b318364db9083fa1057e58a7bb3448587c6b7e4d",
+    "evaluation/E08.json": "7e6f803a0cd1b062b20ff9144989a3ced2d0d5549e7e72c0d2bbc34db2956cdd",
+    "evaluation/E09.json": "772a25a7412093793dd780e03d63ee83fc4168915c858eb8446644468dc71085",
+    "evaluation/E10.json": "6005ae0792655a2b35839068b8890e15ef5b8c8aeba4825d66f51182815e49c5",
+    "evaluation/E11.json": "662c249f905771cfa1e1b289d883ba9093faf49ed63b99c2a27f23fb0a554e47",
+    "evaluation/E12.json": "aecad4aba5ac983ef49e6de2f9c25d2f813e3f47cc7137bf7fccbdccee4af629",
+    "knowledge_base/sources.json": "39a3b2470fcc91dd049fd4666eedbecab514a62a7a95b44c6fc93211f5bdc68b",
+    "review/development.json": "694c2ef36c3736c8e8bf5ea6da99e138409ab75b9194642ebd6ce99ae530b84d",
+    "review/evaluation.json": "f4b4365a577582e89429627bd127bdeb8c2d4bca94df0abf3e6858d4198e4388",
+    "review/rubric.json": "ee98df58c90fba7f579376810d019b7c815a089400f93cfafa265e00cafc4c34",
+    "review/sources.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+  }
+}

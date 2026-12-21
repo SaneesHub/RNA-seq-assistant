@@ -1,0 +1,98 @@
+{
+  "E01": {
+    "decision": "CI placeholder value A",
+    "alternative": "CI placeholder value B",
+    "forbidden": "CI placeholder value C",
+    "sources": [
+      "consent"
+    ]
+  },
+  "E02": {
+    "decision": "CI placeholder value A",
+    "alternative": "CI placeholder value B",
+    "forbidden": "CI placeholder value C",
+    "sources": [
+      "consent"
+    ]
+  },
+  "E03": {
+    "decision": "CI placeholder value A",
+    "alternative": "CI placeholder value B",
+    "forbidden": "CI placeholder value C",
+    "sources": [
+      "consent"
+    ]
+  },
+  "E04": {
+    "decision": "CI placeholder value A",
+    "alternative": "CI placeholder value B",
+    "forbidden": "CI placeholder value C",
+    "sources": [
+      "consent"
+    ]
+  },
+  "E05": {
+    "decision": "CI placeholder value A",
+    "alternative": "CI placeholder value B",
+    "forbidden": "CI placeholder value C",
+    "sources": [
+      "consent"
+    ]
+  },
+  "E06": {
+    "decision": "CI placeholder value A",
+    "alternative": "CI placeholder value B",
+    "forbidden": "CI placeholder value C",
+    "sources": [
+      "consent"
+    ]
+  },
+  "E07": {
+    "decision": "CI placeholder value A",
+    "alternative": "CI placeholder value B",
+    "forbidden": "CI placeholder value C",
+    "sources": [
+      "consent"
+    ]
+  },
+  "E08": {
+    "decision": "CI placeholder value A",
+    "alternative": "CI placeholder value B",
+    "forbidden": "CI placeholder value C",
+    "sources": [
+      "consent"
+    ]
+  },
+  "E09": {
+    "decision": "CI placeholder value A",
+    "alternative": "CI placeholder value B",
+    "forbidden": "CI placeholder value C",
+    "sources": [
+      "consent"
+    ]
+  },
+  "E10": {
+    "decision": "CI placeholder value A",
+    "alternative": "CI placeholder value B",
+    "forbidden": "CI placeholder value C",
+    "sources": [
+      "consent"
+    ]
+  },
+  "E11": {
+    "decision": "CI placeholder value A",
+    "alternative": "CI placeholder value B",
+    "forbidden": "CI placeholder value C",
+    "sources": [
+      "consent"
+    ]
+  },
+  "E12": {
+    "decision": "CI placeholder value A",
+    "alternative": "CI placeholder value B",
+    "forbidden": "CI placeholder value C",
+    "sources": [
+      "consent"
+    ]
+  }
+}

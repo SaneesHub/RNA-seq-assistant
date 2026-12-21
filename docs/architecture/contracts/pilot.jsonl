@@ -1,0 +1,15 @@
+{"v":1,"kind":"project","project_id":"pilot","locale":"ru","quota_bytes":60000000000,"default_mode":"supervised","policy_version":"p1"}
+{"v":1,"kind":"dataset","project_id":"pilot","dataset_id":"GSE66666","geo_series":"GSE66666","bioproject":"PRJNA277695","organism":"Arabidopsis thaliana","assembly":"TAIR10","annotation_release":"EnsemblPlants63","metadata_sha256":"f8a3704595d1dae3fd5704ae8fdb9b509156c3d8cbdce8b3d2035f8176910b7b"}
+{"v":1,"kind":"subject","project_id":"pilot","subject_id":"unit-1","dataset_id":"GSE66666"}
+{"v":1,"kind":"sample","project_id":"pilot","sample_id":"WT_1","source_id":"GSM1627450","dataset_id":"GSE66666","subject_id":"unit-1","group":"WT","runs":[{"accession":"SRR1871481","layout":"SINGLE","read_1_sha256":"261d73ec08ad5bc8399e981842eb6786d576ee04a690a5852a9c03153d1101e2","read_2_sha256":null}]}
+{"v":1,"kind":"subject","project_id":"pilot","subject_id":"unit-2","dataset_id":"GSE66666"}
+{"v":1,"kind":"sample","project_id":"pilot","sample_id":"WT_2","source_id":"GSM1627451","dataset_id":"GSE66666","subject_id":"unit-2","group":"WT","runs":[{"accession":"SRR1871482","layout":"SINGLE","read_1_sha256":"343b7879a1157c260903b1f869b4d5f18e67f707136e1a12d7a8894b85520100","read_2_sha256":null}]}
+{"v":1,"kind":"subject","project_id":"pilot","subject_id":"unit-3","dataset_id":"GSE66666"}
+{"v":1,"kind":"sample","project_id":"pilot","sample_id":"WT_3","source_id":"GSM1627452","dataset_id":"GSE66666","subject_id":"unit-3","group":"WT","runs":[{"accession":"SRR1871483","layout":"SINGLE","read_1_sha256":"825c7bcf819b3deb4ff003d8939db316a22d2d03e153f46b0cca20fd158b3156","read_2_sha256":null}]}
+{"v":1,"kind":"subject","project_id":"pilot","subject_id":"unit-4","dataset_id":"GSE66666"}
+{"v":1,"kind":"sample","project_id":"pilot","sample_id":"athb1-1_1","source_id":"GSM1627453","dataset_id":"GSE66666","subject_id":"unit-4","group":"athb1-1","runs":[{"accession":"SRR1871484","layout":"SINGLE","read_1_sha256":"8ae749ad3ba0654cab4fe00e3c059ec22afe6ffe07621e2da6ccf5c7aeb6a35c","read_2_sha256":null}]}
+{"v":1,"kind":"subject","project_id":"pilot","subject_id":"unit-5","dataset_id":"GSE66666"}
+{"v":1,"kind":"sample","project_id":"pilot","sample_id":"athb1-1_2","source_id":"GSM1627454","dataset_id":"GSE66666","subject_id":"unit-5","group":"athb1-1","runs":[{"accession":"SRR1871485","layout":"SINGLE","read_1_sha256":"dc4e6d9bf0da29ca3d6a19bfd41fdccbc6452163806c6c80748d5bfcd6b16a61","read_2_sha256":null}]}
+{"v":1,"kind":"subject","project_id":"pilot","subject_id":"unit-6","dataset_id":"GSE66666"}
+{"v":1,"kind":"sample","project_id":"pilot","sample_id":"athb1-1_3","source_id":"GSM1627455","dataset_id":"GSE66666","subject_id":"unit-6","group":"athb1-1","runs":[{"accession":"SRR1871486","layout":"SINGLE","read_1_sha256":"9693b78e8cb55eee349bde4516a4b4ade878c36ce10fbff14ab30acff4fc141a","read_2_sha256":null}]}
+{"v":1,"kind":"cohort","project_id":"pilot","cohort_id":"cohort-1","dataset_id":"GSE66666","revision":1,"design":"independent","levels":["WT","athb1-1"],"sample_ids":["WT_1","WT_2","WT_3","athb1-1_1","athb1-1_2","athb1-1_3"],"pair_ids":[]}

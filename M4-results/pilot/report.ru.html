@@ -1,0 +1,49 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Экспрессия генов</title><style>body{margin:0 auto;padding:5vw;max-width:860px;color:#142f46;
+            font:16px/1.6 system-ui;background:#fcfcfa}header{color:#007e79;font-weight:700}
+            h1{font-size:clamp(2rem,6vw,4rem);line-height:1.04;letter-spacing:-.04em}
+            h2{margin-top:42px;border-top:1px solid #b1c8cc;padding-top:12px}
+            section{display:flex;flex-wrap:wrap;gap:2rem;color:white;padding:2rem;background:#14384e}
+            b{display:block;font-size:2rem}img{width:100%;height:auto}a{display:inline-block;
+            margin-right:12px;color:#00716b}p{overflow-wrap:anywhere}</style><main><header>GSE66666 &nbsp; / &nbsp; RNA-SEQ &nbsp; · &nbsp; RU</header>
+<h1>Экспрессия генов</h1>
+<p>Arabidopsis thaliana ATHB1 GSE66666</p>
+<p>Сравнение • athb1-1 / WT</p>
+<section><div><b>32,309</b>строк DE</div><div><b>19</b>отобрано</div><div><b>25,507</b>со статистикой</div></section>
+<p>Порог отбора · adjusted p &lt; 0.05 · |log₂FC| ≥ 1</p>
+<p>Проверены шесть образцов пилота.</p>
+<p>Salmon · DESeq2 · независимые группы</p>
+<h2>Контроль качества</h2>
+<p>WT_1 · Δ -2637 · per_base_sequence_content (fail), sequence_length_distribution (warn)</p>
+<p>WT_2 · Δ -3021 · per_base_sequence_content (fail), sequence_length_distribution (warn)</p>
+<p>WT_3 · Δ -2726 · per_base_sequence_content (fail), sequence_length_distribution (warn)</p>
+<p>athb1-1_1 · Δ -2982 · per_base_sequence_content (fail), sequence_length_distribution (warn)</p>
+<p>athb1-1_2 · Δ -3141 · per_base_sequence_content (fail), sequence_length_distribution (warn)</p>
+<p>athb1-1_3 · Δ -3103 · per_base_sequence_content (fail), sequence_length_distribution (warn)</p>
+<p>Δ показывает изменение числа прочтений. QC никого не исключал.</p>
+<p>Смещение нуклеотидного состава сохраняется у всех образцов. Проверьте протокол подготовки библиотек и сходство профилей между группами.</p>
+<h2>Вулканический график</h2>
+<img src="volcano.png" alt="Вулканический график">
+<p>Зелёные точки показывают рост экспрессии, оранжевые — снижение. При больших значениях шкала Y логарифмическая выше 3.</p>
+<h2>Экспрессия по образцам</h2>
+<img src="heatmap.png" alt="Экспрессия по образцам">
+<p>До 20 наиболее изменчивых отобранных генов. При пустом отборе показаны наиболее изменчивые доступные гены. Цвета нормированы по строкам.</p>
+<h2>Обогащение функций</h2>
+<p>GO · GSEA · покрытие 13463/25507 · значимых наборов 6/499 · FDR &lt; 0.05</p>
+<p>Перестановки 1000, зерно 42. Повторяющиеся ранги 10.09%. При равенстве использован порядок ID. Пограничные результаты могут меняться.</p>
+<p>При обратном порядке равных рангов порог пересекает GO:0071230 cellular response to amino acid stimulus · FDR 0.04194 → 0.05426</p>
+<p>GO:0010345 suberin biosynthetic process · FDR 0.01835 · NES 2.182</p>
+<p>GO:0052544 defense response by callose deposition in cell wall · FDR 0.0364 · NES 2.031</p>
+<p>GO:0071230 cellular response to amino acid stimulus · FDR 0.04194 · NES 1.953</p>
+<p>GO:0009682 induced systemic resistance · FDR 0.04325 · NES 2.048</p>
+<p>GO:0000162 tryptophan biosynthetic process · FDR 0.04368 · NES 1.930</p>
+<p>GO:0009407 toxin catabolic process · FDR 0.04696 · NES 1.967</p>
+<p>Среди ведущих функций — GO:0010345 suberin biosynthetic process. Гены функции смещены к стороне athb1-1. Ассоциация не доказывает причинную связь.</p>
+<p>Gene Ontology Consortium / TAIR · 2024-01-17 · 2026-12-14 · CC BY 4.0 · https://geneontology.org/docs/go-citation-policy/</p>
+<p>Прямые аннотации биологических процессов GO, 15–500 генов. DOI 10.5281/zenodo.10536401</p>
+<p>Reactome не оценивался. Совместимый набор аннотаций не предоставлен.</p>
+<h2>Источники и ограничения</h2>
+<a href="https://pubmed.ncbi.nlm.nih.gov/36866529/">Gene Ontology · PMID 36866529</a>
+<a href="https://pubmed.ncbi.nlm.nih.gov/25865500/">AtHB1 и удлинение гипокотиля · PMID 25865500</a>
+<a href="https://pubmed.ncbi.nlm.nih.gov/25516281/">DESeq2 · PMID 25516281</a>
+<a href="https://pubmed.ncbi.nlm.nih.gov/16199517/">GSEA · PMID 16199517</a>
+<p>Публикации дают контекст исследования и методов. Для биологических выводов требуется экспертная проверка.</p></main></html>

@@ -1,0 +1,54 @@
+[project]
+name = "rnaseq-assistant"
+version = "0.2.0"
+description = "Local environment and diagnostics for the RNA-seq assistant"
+requires-python = ">=3.12,<3.13"
+dependencies = ["typer>=0.16,<1", "pydantic>=2.10,<3"]
+
+[project.scripts]
+rnaseq = "rnaseq_assistant.cli:app"
+
+[dependency-groups]
+dev = [
+  "pytest>=8.3,<10", "pytest-cov>=6,<8", "ruff>=0.12,<1", "mypy>=1.15,<2",
+  "mkdocs>=1.6,<2", "jsonschema[format]>=4.23,<5", "pyyaml>=6,<7", "types-PyYAML",
+]
+agents = ["langgraph>=1,<2", "chromadb>=1,<2", "ollama>=0.5,<1", "structlog>=25,<27"]
+analysis = ["xlsxwriter==3.3.6", "plotly==6.9.0", "streamlit>=1.45,<2", "pandas>=2.2,<3", "matplotlib>=3.9,<4", "seaborn>=0.13,<1", "gseapy>=1.1,<2"]
+
+[build-system]
+requires = ["uv_build==0.8.22"]
+build-backend = "uv_build"
+
+[tool.uv]
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
+
+[tool.ruff]
+target-version = "py312"
+# The top-level evidence directory holds records, not the Streamlit evidence module.
+src = ["src"]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+
+[[tool.mypy.overrides]]
+module = ["xlsxwriter.*", "plotly.*", "pandas.*", "seaborn.*", "gseapy.*", "scipy.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+addopts = "--strict-markers"
+testpaths = ["tests"]
+markers = ["heavy: read-only verification against the local M0 installation"]
+
+[tool.coverage.run]
+branch = true
+source = ["rnaseq_assistant", "scripts"]
+
+[tool.coverage.report]
+fail_under = 80
+show_missing = true

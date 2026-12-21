@@ -1,0 +1,93 @@
+{
+  "index_revision": 1,
+  "documents": [
+    {
+      "source_id": "launch",
+      "kind": "project",
+      "title": "Smart Launch",
+      "version": "0.2",
+      "url": "local://requirements/4.1",
+      "author": "Pet_test",
+      "license": "Local project use",
+      "retrieved": "2026-12-21",
+      "text": "Check study relevance, linked SRA records, group metadata, reference availability and resource limits. Runs of the same sample are not independent biological replicates. Report the reason if fewer than three series qualify."
+    },
+    {
+      "source_id": "consent",
+      "kind": "project",
+      "title": "Supervised decisions",
+      "version": "0.2",
+      "url": "local://requirements/5",
+      "author": "Pet_test",
+      "license": "Local project use",
+      "retrieved": "2026-12-21",
+      "text": "Окончательный выбор набора, изменения состава, метода и лимитов, а также выбор метода обогащения требуют подтверждения пользователя. Решение привязано к плану."
+    },
+    {
+      "source_id": "qc",
+      "kind": "project",
+      "title": "Adaptive QC, section 4.2",
+      "version": "0.2",
+      "url": "local://requirements/4.2",
+      "author": "Pet_test",
+      "license": "Local project use",
+      "retrieved": "2026-12-21",
+      "text": "Обработку FASTQ выполняет только nf-core/rnaseq. Агент не запускает тримминг или повторный FastQC, не изменяет файлы и не исключает образцы."
+    },
+    {
+      "source_id": "compare",
+      "kind": "project",
+      "title": "Comparing QC reports",
+      "version": "0.2",
+      "url": "local://requirements/4.2",
+      "author": "Pet_test",
+      "license": "Local project use",
+      "retrieved": "2026-12-21",
+      "text": "Compare metrics per sample across comparable reports. Identify remaining issues and explicitly disclose when a comparison is unavailable. Distinguish pipeline effects from recommendations."
+    },
+    {
+      "source_id": "methods",
+      "kind": "project",
+      "title": "Enrichment eligibility",
+      "version": "0.2",
+      "url": "local://requirements/4.3",
+      "author": "Pet_test",
+      "license": "Local project use",
+      "retrieved": "2026-12-21",
+      "text": "Для ORA нужен непустой отбор и подходящий фон проверенных генов. Для GSEA нужен пригодный знаковый рейтинг до фильтрации. Если нет допустимого метода, сохранить частичный результат и указать недостающие данные."
+    },
+    {
+      "source_id": "retry",
+      "kind": "project",
+      "title": "Retry accounting",
+      "version": "0.2",
+      "url": "local://requirements/4.4",
+      "author": "Pet_test",
+      "license": "Local project use",
+      "retrieved": "2026-12-21",
+      "text": "Count internal and external retries together. At most three retries per incident, even after restart. Check outputs before proceeding and log the decision."
+    },
+    {
+      "source_id": "repair",
+      "kind": "project",
+      "title": "Recovery boundaries",
+      "version": "0.2",
+      "url": "local://requirements/4.4",
+      "author": "Pet_test",
+      "license": "Local project use",
+      "retrieved": "2026-12-21",
+      "text": "Используются только зарегистрированные технические исправления в рамках согласованного плана. Неопределённая причина требует остановки и диагностического отчёта. Ответ модели не даёт разрешения менять инструменты."
+    },
+    {
+      "source_id": "gsea",
+      "kind": "publication",
+      "title": "Gene set enrichment analysis",
+      "version": "2005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16199517/",
+      "author": "Subramanian et al.",
+      "license": "Original project summary, no article text",
+      "retrieved": "2026-12-21",
+      "text": "GSEA studies whether members of a predefined gene set concentrate near the ends of a ranked list. This can capture coordinated changes across genes."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "base_revision": "781fcd3d4b30b2366205739873c668da7d4693a7",
+  "run": "cb6c10e6474a467e941222c3a049b8f6",
+  "scope": "54fba789511dec93e5c79130a333975822dbfc82c930b92333b2386401a9e89d",
+  "project": "m52local",
+  "manifest": {
+    "files": {
+      ".python-version": "fa682ae9d943f5c8076e68335c9ba3ab4d063ad035c07ac6928653dd4ac50af7",
+      "M0-SAMPLES.tsv": "f8a3704595d1dae3fd5704ae8fdb9b509156c3d8cbdce8b3d2035f8176910b7b",
+      "M0-local.config": "438d02c74fa0f18b4344aefd5a13ead39f9084e40bb0b3bb6b2667b0ac498642",
+      "M0-results/fastq.sha256": "f75d1696d11d8555344e7b795cda11f29a276ac03faa1bdf4294270406cb209b",
+      "docs/architecture/contracts/pilot.jsonl": "fb6cf7be8f2c3092d8b502922a2571309ce15725e417e89a1d2f83c6d9984f13",
+      "docs/architecture/contracts/record.schema.json": "e84da10a42ec43f836e4ef943e7249b3f4bfab3e496bcfbb8faf2ddd0ba2ab32",
+      "locks/pilot.json": "7c960092fb37d28bdcc353a65fe5fe78cffefdf4fb92538c6fa6b6dde6333c05",
+      "pyproject.toml": "bdbb68aba44bb447663f72dcd10133c645b45f829d044f2035b9b004e31372b6",
+      "renv.lock": "f8aef5ded4faf41115a786070e3c2070db180d20b0e77d01f26cb92f38cf34f2",
+      "uv.lock": "2fa5476397a388aded791cb62139d3387c8ef11d9d4ed44beb05629dfef66977"
+    },
+    "policy": "m3.1",
+    "prompt": "0d868e3dc3f0dada91ac83d5803dada3012c4200eb962ad59cf3c8e5211684b3",
+    "source": {
+      "__init__.py": "c53db6baea32c89d180b2f3cc28d345071c5faecf2951a14436d817cd068b57f",
+      "cli.py": "f2f4e52c45c39e24755cf22778b11792dfc5ea0e06f950ac2c124e16a94fc357",
+      "commands.py": "5f7ad88792a46eca97af02db3ae2bdacb4e1ad143abadbc0db55293675cff8e5",
+      "doctor.py": "6c27682794b300e25dcbaf5b87830a91fa7aa3e0e7b10b672a787d4bc7b38f22",
+      "engine.py": "f23c975b213ddd80d2105d74d9968095a2c8edc373e9e90cdbb778714376b0f7",
+      "enrichment.py": "76e03850da3414e116b47a566b68b7ba7268b606de92bba3e483efad53463f92",
+      "experiments.py": "a8bb708ed00800c23fa37a4df93f83b6747ac4b5efd04c0f7cd5f74cb504e548",
+      "healing.py": "6b17c3d7b2f8a550f524e7b4b519cee5c338ac72649018f768efb25eee2c502a",
+      "knowledge.py": "d8d98b5eec1001e479f5ac0f479868155f4c3dab496f61f2928bb70f0f90d169",
+      "launch.py": "e374ef29994e4be21e4e59d71e8f41128762d658a1d49b0a9a65945e917ee242",
+      "policy.py": "d4cffaf4f8847afa674767915c70017d598a7a9afd0f3c0f9e9ecad1e77952cf",
+      "qc.py": "8b49064f40682cfc1a729934501466016a6edc7a3870f6deeb797a6175f0b26d",
+      "qc_advice.py": "5c2e5b0880dd11d192ad62ab8810f877b1cf14f9543f117b7ee8279127a79283",
+      "report.py": "ff0d1b1b4163d2c43cbc7c6f7cd73aae58164b2461839a2c5513ae74b3173e8c",
+      "statistics.py": "5614eccca2f69b1a9b24981b297e230c191328cd498a56bf853b2c126861b45a",
+      "store.py": "d9085f6da5a2f4efd234eb1c2718799c9008814e9555c243924550c86076eeb5",
+      "study.py": "ccbb3abd4f8a404c842f0792beb90d2131feefe3a544276785ec4c32528617af",
+      "supervisor.py": "065eaeec6c1dca09de71c6f4a2aeeeb19e0d7b1010d019a24b76cef30560a376",
+      "workflow.py": "6dc3eee2ba5ceec16591a32e8dc26b38a410753c628592ffb84c0e47a4ee7670"
+    },
+    "study": {
+      "go": "9ec4ddcf293aa9d851b15a4a75a62af05c55ef1046f657c353007047499b3398",
+      "script": "07f53fc30c875b497ca7064934a63db8c66f3080cc161c118f632c664b834a21",
+      "snapshot": "",
+      "uploads": {}
+    }
+  },
+  "at": "2026-12-20T20:20:36.197497+00:00"
+}

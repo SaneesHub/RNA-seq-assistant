@@ -1,0 +1,12 @@
+{
+  "task": "study",
+  "question": "GSE66666 · Как различается экспрессия генов проростков Arabidopsis thaliana между athb1-1 и WT?",
+  "pipeline": "nextflow",
+  "live": false,
+  "advice": "baseline",
+  "alpha": 0.05,
+  "effect": 1,
+  "method": "GSEA",
+  "permutations": 1000,
+  "seed": 42
+}

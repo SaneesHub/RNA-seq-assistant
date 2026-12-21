@@ -1,0 +1,14 @@
+site_name: RNA-seq Assistant
+docs_dir: .runtime/handbook
+site_dir: site
+use_directory_urls: false
+theme:
+  name: mkdocs
+  highlightjs: false
+plugins: []
+markdown_extensions:
+  - tables
+  - fenced_code
+extra_javascript:
+  - mermaid.min.js
+  - docs/mermaid-init.js

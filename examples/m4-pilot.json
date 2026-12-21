@@ -1,0 +1,10 @@
+{
+  "task": "study",
+  "question": "Arabidopsis thaliana · ATHB1 · GSE66666",
+  "pipeline": "reuse",
+  "alpha": 0.05,
+  "effect": 1,
+  "method": "GSEA",
+  "permutations": 1000,
+  "seed": 42
+}

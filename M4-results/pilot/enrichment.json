@@ -1,0 +1,69 @@
+{
+  "method": "GSEA",
+  "permutations": 1000,
+  "reactome_requested": false,
+  "seed": 42,
+  "sources": [
+    {
+      "annotated": 13463,
+      "database": "GO",
+      "genes": 25507,
+      "implementation": "gseapy 1.3.2",
+      "provenance": {
+        "credit": "Gene Ontology Consortium / TAIR",
+        "doi": "10.5281/zenodo.10536401",
+        "license": "CC BY 4.0",
+        "namespace": "AGI",
+        "retrieved": "2026-12-14",
+        "sha256": {
+          "annotations/tair.gaf.gz": "ac86d0ec2a7ffb1985703f96fa2327f6dd6623d2dcf4cbd5e110808c816ff116",
+          "ontology/go-basic.obo": "e078d5406cc78976941578e984e0e3809bc6f4642f8fce404990f5f7c19b0c07"
+        },
+        "taxon": "3702",
+        "terms": "https://geneontology.org/docs/go-citation-policy/",
+        "version": "2024-01-17"
+      },
+      "significant": 6,
+      "tested_sets": 499,
+      "top": [
+        {
+          "nes": 2.182193400257437,
+          "q": 0.018347421532009696,
+          "term": "GO:0010345 suberin biosynthetic process"
+        },
+        {
+          "nes": 2.031499980971866,
+          "q": 0.0364036141508129,
+          "term": "GO:0052544 defense response by callose deposition in cell wall"
+        },
+        {
+          "nes": 1.9528566101488463,
+          "q": 0.04193696350173645,
+          "term": "GO:0071230 cellular response to amino acid stimulus"
+        },
+        {
+          "nes": 2.048118610210247,
+          "q": 0.04324749361116572,
+          "term": "GO:0009682 induced systemic resistance"
+        },
+        {
+          "nes": 1.9300709832779472,
+          "q": 0.04368433698097547,
+          "term": "GO:0000162 tryptophan biosynthetic process"
+        },
+        {
+          "nes": 1.9667213437882707,
+          "q": 0.04696066225454863,
+          "term": "GO:0009407 toxin catabolic process"
+        }
+      ],
+      "sensitivity": [
+        {
+          "term": "GO:0071230 cellular response to amino acid stimulus",
+          "main": 0.0419369635017364,
+          "reverse": 0.0542620793054453
+        }
+      ]
+    }
+  ]
+}

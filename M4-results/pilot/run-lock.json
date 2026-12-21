@@ -1,0 +1,20 @@
+{
+  "files": {
+    ".python-version": "fa682ae9d943f5c8076e68335c9ba3ab4d063ad035c07ac6928653dd4ac50af7",
+    "M0-SAMPLES.tsv": "f8a3704595d1dae3fd5704ae8fdb9b509156c3d8cbdce8b3d2035f8176910b7b",
+    "M0-local.config": "438d02c74fa0f18b4344aefd5a13ead39f9084e40bb0b3bb6b2667b0ac498642",
+    "M0-results/fastq.sha256": "f75d1696d11d8555344e7b795cda11f29a276ac03faa1bdf4294270406cb209b",
+    "docs/architecture/contracts/pilot.jsonl": "4d3fd34e2287989a8cbab931cb8e287fe730784027249137ab939228ec311a61",
+    "docs/architecture/contracts/record.schema.json": "e84da10a42ec43f836e4ef943e7249b3f4bfab3e496bcfbb8faf2ddd0ba2ab32",
+    "locks/pilot.json": "cf000b403d5a602ebb7ba21d7d7475db8625fdb87efe5739553be42a96c023ad",
+    "pyproject.toml": "71d24ec637070fc489955911c279c103d096c49dbd6b0e3decc307dc398f12b1",
+    "renv.lock": "f8aef5ded4faf41115a786070e3c2070db180d20b0e77d01f26cb92f38cf34f2",
+    "uv.lock": "3bb6d5e01d37962b08064c107119fd9732c136b882ab482672e7b6249356a9a2"
+  },
+  "go": "9ec4ddcf293aa9d851b15a4a75a62af05c55ef1046f657c353007047499b3398",
+  "policy": "m3.1",
+  "revision": 1,
+  "run": "ecb7ad91b754479fb79b31a72525d663",
+  "scope": "c50034e32c53cf9fae280bd3ea567bd9a6764d3577a95aa6d4cf0d3f88666b7b",
+  "script": "07f53fc30c875b497ca7064934a63db8c66f3080cc161c118f632c664b834a21"
+}

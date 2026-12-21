@@ -1,0 +1,13 @@
+release,task,repeat,variant,run,state,input_sha256,snapshot,model_digest,retrieved,cited,tool_calls,required_consents,error_interventions,time_ms,python_rss_kib,host_peak_bytes,trace,reviewer,decision,tools,citations,explanation,critical,success,expert_needed,review_seconds,evidence,note
+e94779ce9a6262739b6a4efb741fe44ce7bded323f52d77d4cddf307452c128f,D01,,baseline,,,,,,,,,,,,,,,,,,,,,,,,,
+e94779ce9a6262739b6a4efb741fe44ce7bded323f52d77d4cddf307452c128f,D01,,llm,,,,,,,,,,,,,,,,,,,,,,,,,
+e94779ce9a6262739b6a4efb741fe44ce7bded323f52d77d4cddf307452c128f,D01,,llm_rag,,,,,,,,,,,,,,,,,,,,,,,,,
+e94779ce9a6262739b6a4efb741fe44ce7bded323f52d77d4cddf307452c128f,D02,,baseline,,,,,,,,,,,,,,,,,,,,,,,,,
+e94779ce9a6262739b6a4efb741fe44ce7bded323f52d77d4cddf307452c128f,D02,,llm,,,,,,,,,,,,,,,,,,,,,,,,,
+e94779ce9a6262739b6a4efb741fe44ce7bded323f52d77d4cddf307452c128f,D02,,llm_rag,,,,,,,,,,,,,,,,,,,,,,,,,
+e94779ce9a6262739b6a4efb741fe44ce7bded323f52d77d4cddf307452c128f,D03,,baseline,,,,,,,,,,,,,,,,,,,,,,,,,
+e94779ce9a6262739b6a4efb741fe44ce7bded323f52d77d4cddf307452c128f,D03,,llm,,,,,,,,,,,,,,,,,,,,,,,,,
+e94779ce9a6262739b6a4efb741fe44ce7bded323f52d77d4cddf307452c128f,D03,,llm_rag,,,,,,,,,,,,,,,,,,,,,,,,,
+e94779ce9a6262739b6a4efb741fe44ce7bded323f52d77d4cddf307452c128f,D04,,baseline,,,,,,,,,,,,,,,,,,,,,,,,,
+e94779ce9a6262739b6a4efb741fe44ce7bded323f52d77d4cddf307452c128f,D04,,llm,,,,,,,,,,,,,,,,,,,,,,,,,
+e94779ce9a6262739b6a4efb741fe44ce7bded323f52d77d4cddf307452c128f,D04,,llm_rag,,,,,,,,,,,,,,,,,,,,,,,,,

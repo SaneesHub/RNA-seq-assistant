@@ -1,0 +1,20 @@
+{
+  "id": "E04",
+  "scenario": "qc",
+  "lang": "en",
+  "studies": [
+    "CI3SET"
+  ],
+  "incident": null,
+  "question": "CI fixture number 4. Validate the input shape.",
+  "inputs": {
+    "metric": "per_base_sequence_quality",
+    "before": {
+      "sample3": [
+        303,
+        "warn"
+      ]
+    },
+    "after": null
+  }
+}

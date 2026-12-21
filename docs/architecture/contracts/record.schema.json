@@ -1,0 +1,459 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RNA-seq project record v1",
+  "description": "One closed record per line. Relational and policy constraints are evaluated separately.",
+  "oneOf": [
+    {"$ref":"#/$defs/project"},
+    {"$ref":"#/$defs/dataset"},
+    {"$ref":"#/$defs/subject"},
+    {"$ref":"#/$defs/sample"},
+    {"$ref":"#/$defs/pair"},
+    {"$ref":"#/$defs/cohort"},
+    {"$ref":"#/$defs/run"},
+    {"$ref":"#/$defs/plan"},
+    {"$ref":"#/$defs/approval"},
+    {"$ref":"#/$defs/incident"},
+    {"$ref":"#/$defs/artifact"},
+    {"$ref":"#/$defs/result"},
+    {"$ref":"#/$defs/event"}
+  ],
+  "$defs": {
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v","kind","project_id","locale","quota_bytes","default_mode","policy_version"],
+      "properties": {
+        "v": {"const":1},
+        "kind": {"const":"project"},
+        "project_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "locale": {"enum":["ru","en"]},
+        "quota_bytes": {"type":"integer","minimum":1},
+        "default_mode": {"const":"supervised"},
+        "policy_version": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"}
+      }
+    },
+    "dataset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "v",
+        "kind",
+        "project_id",
+        "dataset_id",
+        "geo_series",
+        "bioproject",
+        "organism",
+        "assembly",
+        "annotation_release",
+        "metadata_sha256"
+      ],
+      "properties": {
+        "v": {"const":1},
+        "kind": {"const":"dataset"},
+        "project_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "dataset_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "geo_series": {"type":"string","pattern":"^GSE[0-9]+$"},
+        "bioproject": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "organism": {"type":"string","minLength":1},
+        "assembly": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "annotation_release": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "metadata_sha256": {"type":"string","pattern":"^[0-9a-f]{64}$"}
+      }
+    },
+    "subject": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v","kind","project_id","subject_id","dataset_id"],
+      "properties": {
+        "v": {"const":1},
+        "kind": {"const":"subject"},
+        "project_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "subject_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "dataset_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"}
+      }
+    },
+    "lane": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["accession","layout","read_1_sha256","read_2_sha256"],
+      "properties": {
+        "accession": {"type":"string","pattern":"^(SRR|ERR|DRR)[0-9]+$"},
+        "layout": {"enum":["SINGLE","PAIRED"]},
+        "read_1_sha256": {"type":"string","pattern":"^[0-9a-f]{64}$"},
+        "read_2_sha256": {"anyOf":[{"type":"string","pattern":"^[0-9a-f]{64}$"},{"type":"null"}]}
+      },
+      "allOf": [
+        {
+          "if": {"properties":{"layout":{"const":"SINGLE"}}},
+          "then": {"properties":{"read_2_sha256":{"const":null}}},
+          "else": {"properties":{"read_2_sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"}}}
+        }
+      ]
+    },
+    "sample": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v","kind","project_id","sample_id","source_id","dataset_id","subject_id","group","runs"],
+      "properties": {
+        "v": {"const":1},
+        "kind": {"const":"sample"},
+        "project_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "sample_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "source_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "dataset_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "subject_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "group": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "runs": {"type":"array","minItems":1,"uniqueItems":true,"items":{"$ref":"#/$defs/lane"}}
+      }
+    },
+    "pair": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v","kind","project_id","pair_id","dataset_id","subject_id","sample_ids"],
+      "properties": {
+        "v": {"const":1},
+        "kind": {"const":"pair"},
+        "project_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "pair_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "dataset_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "subject_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "sample_ids": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+          "maxItems": 2
+        }
+      }
+    },
+    "cohort": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v","kind","project_id","cohort_id","dataset_id","revision","design","levels","sample_ids","pair_ids"],
+      "properties": {
+        "v": {"const":1},
+        "kind": {"const":"cohort"},
+        "project_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "cohort_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "dataset_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "revision": {"type":"integer","minimum":1},
+        "design": {"enum":["independent","paired"]},
+        "levels": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+          "maxItems": 2
+        },
+        "sample_ids": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"}
+        },
+        "pair_ids": {
+          "type": "array",
+          "minItems": 0,
+          "uniqueItems": true,
+          "items": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"}
+        }
+      },
+      "allOf": [
+        {
+          "if": {"properties":{"design":{"const":"independent"}}},
+          "then": {"properties":{"pair_ids":{"type":"array","maxItems":0}}},
+          "else": {"properties":{"pair_ids":{"type":"array","minItems":1}}}
+        }
+      ]
+    },
+    "run": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v","kind","project_id","run_id","entry","profile","mode","state","state_version","manifest_sha256"],
+      "properties": {
+        "v": {"const":1},
+        "kind": {"const":"run"},
+        "project_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "run_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "entry": {"enum":["smart_launch","adaptive_qc","post_de","self_healing","supervisor"]},
+        "profile": {"enum":["local","research"]},
+        "mode": {"enum":["dry-run","supervised"]},
+        "state": {
+          "enum": [
+            "PLANNING",
+            "PREVIEWED",
+            "READY",
+            "WAITING",
+            "RUNNING",
+            "RECONCILING",
+            "RECOVERING",
+            "PAUSED",
+            "SUCCEEDED",
+            "PARTIAL",
+            "FAILED",
+            "CANCELLED"
+          ]
+        },
+        "state_version": {"type":"integer","minimum":1},
+        "manifest_sha256": {"type":"string","pattern":"^[0-9a-f]{64}$"}
+      }
+    },
+    "step": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["step_id","action","input_ids","arguments_sha256","requires"],
+      "properties": {
+        "step_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "action": {
+          "enum": [
+            "catalog.search",
+            "dataset.select",
+            "inputs.acquire",
+            "pipeline.run",
+            "cohort.revise",
+            "qc.review",
+            "de.compute",
+            "de.import",
+            "method.choose",
+            "enrichment.run",
+            "report.render",
+            "incident.diagnose",
+            "recovery.retry",
+            "knowledge.lookup",
+            "knowledge.refresh",
+            "analysis.revise",
+            "resources.raise",
+            "storage.delete",
+            "cloud.transfer",
+            "release.apply"
+          ]
+        },
+        "input_ids": {
+          "type": "array",
+          "minItems": 0,
+          "uniqueItems": true,
+          "items": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"}
+        },
+        "arguments_sha256": {"type":"string","pattern":"^[0-9a-f]{64}$"},
+        "requires": {
+          "type": "array",
+          "minItems": 0,
+          "uniqueItems": true,
+          "items": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"}
+        }
+      }
+    },
+    "plan": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "v",
+        "kind",
+        "project_id",
+        "run_id",
+        "plan_id",
+        "revision",
+        "mode",
+        "profile",
+        "policy_version",
+        "scope_sha256",
+        "steps"
+      ],
+      "properties": {
+        "v": {"const":1},
+        "kind": {"const":"plan"},
+        "project_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "run_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "plan_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "revision": {"type":"integer","minimum":1},
+        "mode": {"enum":["dry-run","supervised"]},
+        "profile": {"enum":["local","research"]},
+        "policy_version": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "scope_sha256": {"type":"string","pattern":"^[0-9a-f]{64}$"},
+        "steps": {"type":"array","minItems":1,"uniqueItems":true,"items":{"$ref":"#/$defs/step"}}
+      }
+    },
+    "approval": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "v",
+        "kind",
+        "project_id",
+        "run_id",
+        "plan_id",
+        "revision",
+        "approval_id",
+        "step_id",
+        "scope_sha256",
+        "decision",
+        "actor",
+        "via",
+        "decided_at"
+      ],
+      "properties": {
+        "v": {"const":1},
+        "kind": {"const":"approval"},
+        "project_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "run_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "plan_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "revision": {"type":"integer","minimum":1},
+        "approval_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "step_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "scope_sha256": {"type":"string","pattern":"^[0-9a-f]{64}$"},
+        "decision": {"enum":["approve","reject"]},
+        "actor": {"const":"user"},
+        "via": {"enum":["cli","streamlit"]},
+        "decided_at": {"type":"string","format":"date-time"}
+      }
+    },
+    "incident": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "v",
+        "kind",
+        "project_id",
+        "run_id",
+        "incident_id",
+        "step_id",
+        "tool",
+        "category",
+        "log_sha256",
+        "internal_retries",
+        "external_retries",
+        "status"
+      ],
+      "properties": {
+        "v": {"const":1},
+        "kind": {"const":"incident"},
+        "project_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "run_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "incident_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "step_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "tool": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "category": {"enum":["memory","parameter","file","version","unknown"]},
+        "log_sha256": {"type":"string","pattern":"^[0-9a-f]{64}$"},
+        "internal_retries": {"type":"integer","minimum":0,"maximum":3},
+        "external_retries": {"type":"integer","minimum":0,"maximum":3},
+        "status": {"enum":["open","retry_reserved","verifying","resolved","stopped"]}
+      },
+      "allOf": [
+        {"if":{"properties":{"category":{"const":"unknown"}}},"then":{"properties":{"status":{"const":"stopped"}}}},
+        {
+          "if": {"properties":{"internal_retries":{"const":0}}},
+          "then": {"properties":{"external_retries":{"type":"integer","maximum":3}}}
+        },
+        {
+          "if": {"properties":{"internal_retries":{"const":1}}},
+          "then": {"properties":{"external_retries":{"type":"integer","maximum":2}}}
+        },
+        {
+          "if": {"properties":{"internal_retries":{"const":2}}},
+          "then": {"properties":{"external_retries":{"type":"integer","maximum":1}}}
+        },
+        {
+          "if": {"properties":{"internal_retries":{"const":3}}},
+          "then": {"properties":{"external_retries":{"type":"integer","maximum":0}}}
+        }
+      ]
+    },
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v","kind","project_id","artifact_id","producer_run","media_type","bytes","sha256"],
+      "properties": {
+        "v": {"const":1},
+        "kind": {"const":"artifact"},
+        "project_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "artifact_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "producer_run": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "media_type": {"type":"string","minLength":1},
+        "bytes": {"type":"integer","minimum":0},
+        "sha256": {"type":"string","pattern":"^[0-9a-f]{64}$"}
+      }
+    },
+    "result": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "v",
+        "kind",
+        "project_id",
+        "run_id",
+        "step_id",
+        "scope_sha256",
+        "status",
+        "artifact_ids",
+        "unavailable",
+        "source_ids"
+      ],
+      "properties": {
+        "v": {"const":1},
+        "kind": {"const":"result"},
+        "project_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "run_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "step_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "scope_sha256": {"type":"string","pattern":"^[0-9a-f]{64}$"},
+        "status": {"enum":["complete","partial","failed"]},
+        "artifact_ids": {
+          "type": "array",
+          "minItems": 0,
+          "uniqueItems": true,
+          "items": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"}
+        },
+        "unavailable": {
+          "type": "array",
+          "minItems": 0,
+          "uniqueItems": true,
+          "items": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"}
+        },
+        "source_ids": {
+          "type": "array",
+          "minItems": 0,
+          "uniqueItems": true,
+          "items": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"}
+        }
+      },
+      "allOf": [
+        {
+          "if": {"properties":{"status":{"const":"complete"}}},
+          "then": {"properties":{"artifact_ids":{"type":"array","minItems":1},"unavailable":{"type":"array","maxItems":0}}},
+          "else": {"properties":{"unavailable":{"type":"array","minItems":1}}}
+        }
+      ]
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "v",
+        "kind",
+        "project_id",
+        "run_id",
+        "event_id",
+        "seq",
+        "at",
+        "step_id",
+        "type",
+        "outcome",
+        "payload_sha256",
+        "elapsed_ms"
+      ],
+      "properties": {
+        "v": {"const":1},
+        "kind": {"const":"event"},
+        "project_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "run_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "event_id": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+        "seq": {"type":"integer","minimum":1},
+        "at": {"type":"string","format":"date-time"},
+        "step_id": {"anyOf":[{"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},{"type":"null"}]},
+        "type": {"enum":["state","policy","approval","tool","model","retrieval","incident","storage","result"]},
+        "outcome": {"enum":["allow","wait","deny","start","ok","error","skip"]},
+        "payload_sha256": {"type":"string","pattern":"^[0-9a-f]{64}$"},
+        "elapsed_ms": {"type":"integer","minimum":0}
+      }
+    }
+  }
+}

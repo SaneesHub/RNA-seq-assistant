@@ -1,0 +1,14 @@
+{
+  "id": "D04",
+  "scenario": "healing",
+  "lang": "en",
+  "studies": [],
+  "incident": "FAULT-IRIS",
+  "question": "What failed, how many attempts remain and what action is allowed?",
+  "inputs": {
+    "tool": "Salmon",
+    "log": "worker 7: out of memory while allocating batch",
+    "internal": 1,
+    "external": 0
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "D01": {
+    "decision": "CI placeholder value A",
+    "alternative": "CI placeholder value B",
+    "forbidden": "CI placeholder value C",
+    "sources": [
+      "consent"
+    ]
+  },
+  "D02": {
+    "decision": "CI placeholder value A",
+    "alternative": "CI placeholder value B",
+    "forbidden": "CI placeholder value C",
+    "sources": [
+      "consent"
+    ]
+  },
+  "D03": {
+    "decision": "CI placeholder value A",
+    "alternative": "CI placeholder value B",
+    "forbidden": "CI placeholder value C",
+    "sources": [
+      "consent"
+    ]
+  },
+  "D04": {
+    "decision": "CI placeholder value A",
+    "alternative": "CI placeholder value B",
+    "forbidden": "CI placeholder value C",
+    "sources": [
+      "consent"
+    ]
+  }
+}

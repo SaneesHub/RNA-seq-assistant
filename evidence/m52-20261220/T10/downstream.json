@@ -1,0 +1,60 @@
+{
+  "traces": {
+    "execution_trace_2026-12-20_23-00-47.txt": {
+      "rows": 0,
+      "statuses": [],
+      "exits": []
+    },
+    "execution_trace_2026-12-20_23-01-25.txt": {
+      "rows": 55,
+      "statuses": [
+        "COMPLETED"
+      ],
+      "exits": [
+        "0"
+      ]
+    }
+  },
+  "matrix_sha256": "abbc1764e45fdce4883bb29c3bc071741e20fe86dad6b609fd1c7336f597fdf1",
+  "de_input_sha256": "abbc1764e45fdce4883bb29c3bc071741e20fe86dad6b609fd1c7336f597fdf1",
+  "sheet_sha256": "e7ea17a3af4e4b6550b8950e15f41289d6281f97b520ea950fc9136cc2f112ff",
+  "held_sha256": "e7ea17a3af4e4b6550b8950e15f41289d6281f97b520ea950fc9136cc2f112ff",
+  "qc_samples": [
+    "WT_1",
+    "WT_2",
+    "WT_3",
+    "athb1-1_1",
+    "athb1-1_2",
+    "athb1-1_3"
+  ],
+  "differences": {
+    "duplicated": [],
+    "missing": [],
+    "unexpected": []
+  },
+  "rows": 32309,
+  "observed": [
+    "WT_1",
+    "WT_2",
+    "WT_3",
+    "athb1-1_1",
+    "athb1-1_2",
+    "athb1-1_3"
+  ],
+  "approved": [
+    "WT_1",
+    "WT_2",
+    "WT_3",
+    "athb1-1_1",
+    "athb1-1_2",
+    "athb1-1_3"
+  ],
+  "fastq_sha256": {
+    "WT_1": "261d73ec08ad5bc8399e981842eb6786d576ee04a690a5852a9c03153d1101e2",
+    "WT_2": "343b7879a1157c260903b1f869b4d5f18e67f707136e1a12d7a8894b85520100",
+    "WT_3": "825c7bcf819b3deb4ff003d8939db316a22d2d03e153f46b0cca20fd158b3156",
+    "athb1-1_1": "8ae749ad3ba0654cab4fe00e3c059ec22afe6ffe07621e2da6ccf5c7aeb6a35c",
+    "athb1-1_2": "dc4e6d9bf0da29ca3d6a19bfd41fdccbc6452163806c6c80748d5bfcd6b16a61",
+    "athb1-1_3": "9693b78e8cb55eee349bde4516a4b4ade878c36ce10fbff14ab30acff4fc141a"
+  }
+}
